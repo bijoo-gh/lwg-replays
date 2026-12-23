@@ -178,6 +178,12 @@ CASES = [
       'tournament_name': 'Closed Event Cup Vol 10', 'season': '10'}),
     ('ce_replay_folder/CE Replay Folder/casual_game.json',
      {'is_tournament': False, 'tournament_type': None}),
+    # in-game ladder replays (LWG 5.10+), fetched from the game server
+    ('ranked_replays/season 3/Haffey_v_Sort_on_Acadia_g4516.json',
+     {'is_tournament': False, 'tournament_type': 'Ranked Ladder',
+      'tournament_name': 'Ranked Ladder Season 3', 'season': '3'}),
+    ('ranked_replays/season 12/A_v_B_on_Xenos_g99999.json',
+     {'tournament_type': 'Ranked Ladder', 'season': '12'}),
 ]
 
 

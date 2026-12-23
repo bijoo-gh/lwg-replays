@@ -11493,6 +11493,750 @@
      "ID": "discord-attachment-1556500099146977302"
     }
    ]
+  },
+  {
+   "remote": "lwg-ladder:season-3",
+   "prefix": "ranked_replays",
+   "files": [
+    {
+     "Path": "season 3/Aicy_v_Lagrange_on_Cursed_Temple_g3743.json",
+     "Name": "Aicy_v_Lagrange_on_Cursed_Temple_g3743.json",
+     "Size": 554735,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-19T12:53:23.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3743"
+    },
+    {
+     "Path": "season 3/AustriaNoob_v_Shadow_Ruler_on_Cursed_Temple_g4525.json",
+     "Name": "AustriaNoob_v_Shadow_Ruler_on_Cursed_Temple_g4525.json",
+     "Size": 244860,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-19T14:17:56.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4525"
+    },
+    {
+     "Path": "season 3/AustriaNoob_v_Shadow_Ruler_on_Ravaged_g4526.json",
+     "Name": "AustriaNoob_v_Shadow_Ruler_on_Ravaged_g4526.json",
+     "Size": 148523,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-19T14:40:14.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4526"
+    },
+    {
+     "Path": "season 3/BraveHeart_v_SteveBallmer_on_Cursed_Temple_g4168.json",
+     "Name": "BraveHeart_v_SteveBallmer_on_Cursed_Temple_g4168.json",
+     "Size": 331763,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-06T17:05:02.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4168"
+    },
+    {
+     "Path": "season 3/ConsciouslyEating_v_Rai97_on_Acadia_g3741.json",
+     "Name": "ConsciouslyEating_v_Rai97_on_Acadia_g3741.json",
+     "Size": 515470,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-18T06:42:01.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3741"
+    },
+    {
+     "Path": "season 3/Dames_v_Decagon_on_Xenos_g3849.json",
+     "Name": "Dames_v_Decagon_on_Xenos_g3849.json",
+     "Size": 345572,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-22T21:35:59.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3849"
+    },
+    {
+     "Path": "season 3/Dames_v_Shadow_Ruler_on_Acadia_g4070.json",
+     "Name": "Dames_v_Shadow_Ruler_on_Acadia_g4070.json",
+     "Size": 313874,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-02T20:15:41.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4070"
+    },
+    {
+     "Path": "season 3/Feed_me_jr_v_Shadow_Ruler_on_Ravaged_g4501.json",
+     "Name": "Feed_me_jr_v_Shadow_Ruler_on_Ravaged_g4501.json",
+     "Size": 82082,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-18T13:50:52.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4501"
+    },
+    {
+     "Path": "season 3/Frostburnt_v_Rai97_on_Little_Ohana_g3756.json",
+     "Name": "Frostburnt_v_Rai97_on_Little_Ohana_g3756.json",
+     "Size": 320204,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-20T01:04:49.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3756"
+    },
+    {
+     "Path": "season 3/Frostburnt_v_Sort_on_Cursed_Temple_g4058.json",
+     "Name": "Frostburnt_v_Sort_on_Cursed_Temple_g4058.json",
+     "Size": 379414,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-02T18:51:32.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4058"
+    },
+    {
+     "Path": "season 3/Frostburnt_v_Sort_on_Mirrored_Mire_LE_g4029.json",
+     "Name": "Frostburnt_v_Sort_on_Mirrored_Mire_LE_g4029.json",
+     "Size": 159751,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-01T17:48:44.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4029"
+    },
+    {
+     "Path": "season 3/Haffey_v_LoveSosa_on_Acadia_g3872.json",
+     "Name": "Haffey_v_LoveSosa_on_Acadia_g3872.json",
+     "Size": 314651,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-24T05:01:38.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3872"
+    },
+    {
+     "Path": "season 3/Haffey_v_LoveSosa_on_Cursed_Temple_g3848.json",
+     "Name": "Haffey_v_LoveSosa_on_Cursed_Temple_g3848.json",
+     "Size": 419747,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-22T20:58:02.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3848"
+    },
+    {
+     "Path": "season 3/Haffey_v_LoveSosa_on_Icecold_LE_g3874.json",
+     "Name": "Haffey_v_LoveSosa_on_Icecold_LE_g3874.json",
+     "Size": 211966,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-24T05:27:58.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3874"
+    },
+    {
+     "Path": "season 3/Haffey_v_LoveSosa_on_Little_Ohana_g3845.json",
+     "Name": "Haffey_v_LoveSosa_on_Little_Ohana_g3845.json",
+     "Size": 359295,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-22T20:24:23.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3845"
+    },
+    {
+     "Path": "season 3/Haffey_v_LoveSosa_on_Ravaged_g3785.json",
+     "Name": "Haffey_v_LoveSosa_on_Ravaged_g3785.json",
+     "Size": 108165,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-20T18:26:01.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3785"
+    },
+    {
+     "Path": "season 3/Haffey_v_LoveSosa_on_Silent_Fjord_g3846.json",
+     "Name": "Haffey_v_LoveSosa_on_Silent_Fjord_g3846.json",
+     "Size": 98244,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-22T20:40:46.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3846"
+    },
+    {
+     "Path": "season 3/Haffey_v_LoveSosa_on_Silent_Fjord_g3873.json",
+     "Name": "Haffey_v_LoveSosa_on_Silent_Fjord_g3873.json",
+     "Size": 192081,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-24T05:16:40.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3873"
+    },
+    {
+     "Path": "season 3/Haffey_v_Sort_on_Acadia_g4515.json",
+     "Name": "Haffey_v_Sort_on_Acadia_g4515.json",
+     "Size": 160826,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-18T22:17:31.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4515"
+    },
+    {
+     "Path": "season 3/Haffey_v_Sort_on_Acadia_g4516.json",
+     "Name": "Haffey_v_Sort_on_Acadia_g4516.json",
+     "Size": 148713,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-18T22:27:56.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4516"
+    },
+    {
+     "Path": "season 3/Haffey_v_Sort_on_Silent_Fjord_g4453.json",
+     "Name": "Haffey_v_Sort_on_Silent_Fjord_g4453.json",
+     "Size": 263400,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-16T19:31:11.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4453"
+    },
+    {
+     "Path": "season 3/KneezeyWhale_v_crayon_on_Little_Ohana_g3800.json",
+     "Name": "KneezeyWhale_v_crayon_on_Little_Ohana_g3800.json",
+     "Size": 112267,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-21T04:43:55.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3800"
+    },
+    {
+     "Path": "season 3/KneezeyWhale_v_crayon_on_Little_Ohana_g3801.json",
+     "Name": "KneezeyWhale_v_crayon_on_Little_Ohana_g3801.json",
+     "Size": 114695,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-21T04:54:20.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3801"
+    },
+    {
+     "Path": "season 3/KneezeyWhale_v_crayon_on_Ravaged_g3799.json",
+     "Name": "KneezeyWhale_v_crayon_on_Ravaged_g3799.json",
+     "Size": 239540,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-21T04:28:17.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3799"
+    },
+    {
+     "Path": "season 3/Liam12345_v_ConsciouslyEating_on_Cursed_Temple_g4576.json",
+     "Name": "Liam12345_v_ConsciouslyEating_on_Cursed_Temple_g4576.json",
+     "Size": 106013,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-20T15:47:34.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4576"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_Aicy_on_Icecold_LE_g3753.json",
+     "Name": "LoveSosa_v_Aicy_on_Icecold_LE_g3753.json",
+     "Size": 219271,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-19T22:58:45.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3753"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_Aicy_on_Silent_Fjord_g4234.json",
+     "Name": "LoveSosa_v_Aicy_on_Silent_Fjord_g4234.json",
+     "Size": 286457,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-08T22:28:31.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4234"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_Frostburnt_on_Little_Ohana_g3827.json",
+     "Name": "LoveSosa_v_Frostburnt_on_Little_Ohana_g3827.json",
+     "Size": 363998,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-22T02:27:59.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3827"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_Frostburnt_on_Mirrored_Mire_LE_g3782.json",
+     "Name": "LoveSosa_v_Frostburnt_on_Mirrored_Mire_LE_g3782.json",
+     "Size": 330597,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-20T17:45:10.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3782"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_Haffey_on_Icecold_LE_g3786.json",
+     "Name": "LoveSosa_v_Haffey_on_Icecold_LE_g3786.json",
+     "Size": 469282,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-20T18:39:44.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3786"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_Haffey_on_Silent_Fjord_g3847.json",
+     "Name": "LoveSosa_v_Haffey_on_Silent_Fjord_g3847.json",
+     "Size": 99767,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-22T20:47:35.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3847"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_Shadow_Ruler_on_Icecold_LE_g4155.json",
+     "Name": "LoveSosa_v_Shadow_Ruler_on_Icecold_LE_g4155.json",
+     "Size": 341018,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-06T07:56:48.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4155"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4064.json",
+     "Name": "LoveSosa_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4064.json",
+     "Size": 339858,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-02T19:41:58.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4064"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_Shadow_Ruler_on_Ravaged_g4471.json",
+     "Name": "LoveSosa_v_Shadow_Ruler_on_Ravaged_g4471.json",
+     "Size": 67201,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-17T17:36:52.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4471"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_giorgichad_on_Silent_Fjord_g4566.json",
+     "Name": "LoveSosa_v_giorgichad_on_Silent_Fjord_g4566.json",
+     "Size": 413680,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-20T08:47:57.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4566"
+    },
+    {
+     "Path": "season 3/LoveSosa_v_itzJ_on_Cursed_Temple_g3754.json",
+     "Name": "LoveSosa_v_itzJ_on_Cursed_Temple_g3754.json",
+     "Size": 398695,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-19T23:18:37.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3754"
+    },
+    {
+     "Path": "season 3/LucrativeGalbani_v_crayon_on_Mirrored_Mire_LE_g3803.json",
+     "Name": "LucrativeGalbani_v_crayon_on_Mirrored_Mire_LE_g3803.json",
+     "Size": 210904,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-21T05:05:54.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3803"
+    },
+    {
+     "Path": "season 3/Nooobmaster69_v_Shadow_Ruler_on_Acadia_g4673.json",
+     "Name": "Nooobmaster69_v_Shadow_Ruler_on_Acadia_g4673.json",
+     "Size": 425800,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-23T13:29:15.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4673"
+    },
+    {
+     "Path": "season 3/Object_v_Lagrange_on_Acadia_g4609.json",
+     "Name": "Object_v_Lagrange_on_Acadia_g4609.json",
+     "Size": 289338,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-21T01:59:57.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4609"
+    },
+    {
+     "Path": "season 3/Object_v_Lagrange_on_Ravaged_g4610.json",
+     "Name": "Object_v_Lagrange_on_Ravaged_g4610.json",
+     "Size": 469555,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-21T02:19:51.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4610"
+    },
+    {
+     "Path": "season 3/Rai97_v_crayon_on_Cursed_Temple_g3768.json",
+     "Name": "Rai97_v_crayon_on_Cursed_Temple_g3768.json",
+     "Size": 228572,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-20T04:28:50.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3768"
+    },
+    {
+     "Path": "season 3/SatCitAnanda_v_Shadow_Ruler_on_Ravaged_g4623.json",
+     "Name": "SatCitAnanda_v_Shadow_Ruler_on_Ravaged_g4623.json",
+     "Size": 91470,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-21T20:19:15.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4623"
+    },
+    {
+     "Path": "season 3/Shadow_Ruler_v_Antyy2012_on_Mirrored_Mire_LE_g4660.json",
+     "Name": "Shadow_Ruler_v_Antyy2012_on_Mirrored_Mire_LE_g4660.json",
+     "Size": 178112,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-22T19:56:52.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4660"
+    },
+    {
+     "Path": "season 3/Shadow_Ruler_v_AustriaNoob_on_Xenos_g4527.json",
+     "Name": "Shadow_Ruler_v_AustriaNoob_on_Xenos_g4527.json",
+     "Size": 49407,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-19T14:54:19.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4527"
+    },
+    {
+     "Path": "season 3/Shadow_Ruler_v_Azeroth_on_Mirrored_Mire_LE_g4363.json",
+     "Name": "Shadow_Ruler_v_Azeroth_on_Mirrored_Mire_LE_g4363.json",
+     "Size": 47807,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-13T08:22:43.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4363"
+    },
+    {
+     "Path": "season 3/Shadow_Ruler_v_BraveHeart_on_Cursed_Temple_g4343.json",
+     "Name": "Shadow_Ruler_v_BraveHeart_on_Cursed_Temple_g4343.json",
+     "Size": 262151,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-12T15:35:49.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4343"
+    },
+    {
+     "Path": "season 3/Shadow_Ruler_v_LoveSosa_on_Little_Ohana_g4154.json",
+     "Name": "Shadow_Ruler_v_LoveSosa_on_Little_Ohana_g4154.json",
+     "Size": 316352,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-06T07:40:23.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4154"
+    },
+    {
+     "Path": "season 3/Shadow_Ruler_v_TheDarkRealm_on_Little_Ohana_g4153.json",
+     "Name": "Shadow_Ruler_v_TheDarkRealm_on_Little_Ohana_g4153.json",
+     "Size": 211279,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-06T07:27:34.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4153"
+    },
+    {
+     "Path": "season 3/Shadow_Ruler_v_veni_on_Acadia_g4507.json",
+     "Name": "Shadow_Ruler_v_veni_on_Acadia_g4507.json",
+     "Size": 261656,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-18T17:33:57.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4507"
+    },
+    {
+     "Path": "season 3/Sort_v_AustriaNoob_on_Acadia_g4529.json",
+     "Name": "Sort_v_AustriaNoob_on_Acadia_g4529.json",
+     "Size": 357887,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-19T14:59:01.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4529"
+    },
+    {
+     "Path": "season 3/Sort_v_Baks_on_Acadia_g4177.json",
+     "Name": "Sort_v_Baks_on_Acadia_g4177.json",
+     "Size": 476619,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-06T20:26:42.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4177"
+    },
+    {
+     "Path": "season 3/Sort_v_BraveHeart_on_Ravaged_g4420.json",
+     "Name": "Sort_v_BraveHeart_on_Ravaged_g4420.json",
+     "Size": 177534,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-15T18:09:22.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4420"
+    },
+    {
+     "Path": "season 3/Sort_v_Haffey_on_Icecold_LE_g4533.json",
+     "Name": "Sort_v_Haffey_on_Icecold_LE_g4533.json",
+     "Size": 402166,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-19T16:52:40.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4533"
+    },
+    {
+     "Path": "season 3/Sort_v_Haffey_on_Ravaged_g4037.json",
+     "Name": "Sort_v_Haffey_on_Ravaged_g4037.json",
+     "Size": 388458,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-02T00:03:29.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4037"
+    },
+    {
+     "Path": "season 3/Sort_v_Haffey_on_Silent_Fjord_g4514.json",
+     "Name": "Sort_v_Haffey_on_Silent_Fjord_g4514.json",
+     "Size": 190233,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-18T21:59:57.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4514"
+    },
+    {
+     "Path": "season 3/Sort_v_Object_on_Acadia_g4603.json",
+     "Name": "Sort_v_Object_on_Acadia_g4603.json",
+     "Size": 386411,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-20T21:48:47.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4603"
+    },
+    {
+     "Path": "season 3/Sort_v_Object_on_Ravaged_g4606.json",
+     "Name": "Sort_v_Object_on_Ravaged_g4606.json",
+     "Size": 333094,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-20T23:45:55.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4606"
+    },
+    {
+     "Path": "season 3/Sort_v_Shadow_Ruler_on_Xenos_g4659.json",
+     "Name": "Sort_v_Shadow_Ruler_on_Xenos_g4659.json",
+     "Size": 109290,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-22T19:46:10.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4659"
+    },
+    {
+     "Path": "season 3/Sort_v_icomefromsc_on_Icecold_LE_g4232.json",
+     "Name": "Sort_v_icomefromsc_on_Icecold_LE_g4232.json",
+     "Size": 235023,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-08T21:52:26.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4232"
+    },
+    {
+     "Path": "season 3/Sort_v_icomefromsc_on_Xenos_g4231.json",
+     "Name": "Sort_v_icomefromsc_on_Xenos_g4231.json",
+     "Size": 210900,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-08T21:30:22.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4231"
+    },
+    {
+     "Path": "season 3/SteveBallmer_v_BraveHeart_on_Icecold_LE_g4353.json",
+     "Name": "SteveBallmer_v_BraveHeart_on_Icecold_LE_g4353.json",
+     "Size": 200884,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-12T19:08:01.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4353"
+    },
+    {
+     "Path": "season 3/SteveBallmer_v_BraveHeart_on_Mirrored_Mire_LE_g4203.json",
+     "Name": "SteveBallmer_v_BraveHeart_on_Mirrored_Mire_LE_g4203.json",
+     "Size": 273532,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-07T18:49:43.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4203"
+    },
+    {
+     "Path": "season 3/SteveBallmer_v_COl_on_Icecold_LE_g4264.json",
+     "Name": "SteveBallmer_v_COl_on_Icecold_LE_g4264.json",
+     "Size": 159328,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-09T23:50:20.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4264"
+    },
+    {
+     "Path": "season 3/SteveBallmer_v_EpicPlants_on_Xenos_g4094.json",
+     "Name": "SteveBallmer_v_EpicPlants_on_Xenos_g4094.json",
+     "Size": 557598,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-03T22:11:43.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4094"
+    },
+    {
+     "Path": "season 3/TheDarkRealm_v_Shadow_Ruler_on_Icecold_LE_g3895.json",
+     "Name": "TheDarkRealm_v_Shadow_Ruler_on_Icecold_LE_g3895.json",
+     "Size": 167752,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-25T13:31:28.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3895"
+    },
+    {
+     "Path": "season 3/TheDarkRealm_v_Shadow_Ruler_on_Little_Ohana_g3896.json",
+     "Name": "TheDarkRealm_v_Shadow_Ruler_on_Little_Ohana_g3896.json",
+     "Size": 174307,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-25T13:41:28.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3896"
+    },
+    {
+     "Path": "season 3/TheDarkRealm_v_Shadow_Ruler_on_Silent_Fjord_g3891.json",
+     "Name": "TheDarkRealm_v_Shadow_Ruler_on_Silent_Fjord_g3891.json",
+     "Size": 189084,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-25T08:59:33.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3891"
+    },
+    {
+     "Path": "season 3/TheWorker_v_LoveSosa_on_Mirrored_Mire_LE_g4136.json",
+     "Name": "TheWorker_v_LoveSosa_on_Mirrored_Mire_LE_g4136.json",
+     "Size": 324301,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-05T20:24:24.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4136"
+    },
+    {
+     "Path": "season 3/azax_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4042.json",
+     "Name": "azax_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4042.json",
+     "Size": 41627,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-02T09:05:01.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4042"
+    },
+    {
+     "Path": "season 3/bijoo_v_DinoDieno_on_Icecold_LE_g3844.json",
+     "Name": "bijoo_v_DinoDieno_on_Icecold_LE_g3844.json",
+     "Size": 622205,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-22T19:56:15.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3844"
+    },
+    {
+     "Path": "season 3/bijoo_v_Frostburnt_on_Icecold_LE_g3825.json",
+     "Name": "bijoo_v_Frostburnt_on_Icecold_LE_g3825.json",
+     "Size": 431204,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-22T02:04:21.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3825"
+    },
+    {
+     "Path": "season 3/bijoo_v_MKP_on_Silent_Fjord_g3909.json",
+     "Name": "bijoo_v_MKP_on_Silent_Fjord_g3909.json",
+     "Size": 338496,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-25T22:20:33.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3909"
+    },
+    {
+     "Path": "season 3/bijoo_v_Sort_on_Mirrored_Mire_LE_g4358.json",
+     "Name": "bijoo_v_Sort_on_Mirrored_Mire_LE_g4358.json",
+     "Size": 561263,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-12T23:42:10.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4358"
+    },
+    {
+     "Path": "season 3/crayon_v_BRUH1000_on_Ravaged_g3795.json",
+     "Name": "crayon_v_BRUH1000_on_Ravaged_g3795.json",
+     "Size": 37922,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-21T03:39:26.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3795"
+    },
+    {
+     "Path": "season 3/frodo_baggins_v_tzonny97_on_Ravaged_g3788.json",
+     "Name": "frodo_baggins_v_tzonny97_on_Ravaged_g3788.json",
+     "Size": 88055,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-20T22:21:13.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3788"
+    },
+    {
+     "Path": "season 3/icomefromsc_v_EpicPlants_on_Icecold_LE_g4038.json",
+     "Name": "icomefromsc_v_EpicPlants_on_Icecold_LE_g4038.json",
+     "Size": 838836,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-02T00:25:04.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4038"
+    },
+    {
+     "Path": "season 3/icomefromsc_v_LoveSosa_on_Icecold_LE_g4035.json",
+     "Name": "icomefromsc_v_LoveSosa_on_Icecold_LE_g4035.json",
+     "Size": 492397,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-01T22:48:57.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4035"
+    },
+    {
+     "Path": "season 3/itzJ_v_LoveSosa_on_Little_Ohana_g3755.json",
+     "Name": "itzJ_v_LoveSosa_on_Little_Ohana_g3755.json",
+     "Size": 444764,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-19T23:51:35.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3755"
+    },
+    {
+     "Path": "season 3/itzJ_v_icomefromsc_on_Mirrored_Mire_LE_g4036.json",
+     "Name": "itzJ_v_icomefromsc_on_Mirrored_Mire_LE_g4036.json",
+     "Size": 510183,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-01T23:12:07.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4036"
+    },
+    {
+     "Path": "season 3/tzonny97_v_frodo_baggins_on_Cursed_Temple_g3775.json",
+     "Name": "tzonny97_v_frodo_baggins_on_Cursed_Temple_g3775.json",
+     "Size": 166202,
+     "MimeType": "application/json",
+     "ModTime": "2026-11-20T15:36:48.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-3775"
+    },
+    {
+     "Path": "season 3/veni_v_Shadow_Ruler_on_Cursed_Temple_g4443.json",
+     "Name": "veni_v_Shadow_Ruler_on_Cursed_Temple_g4443.json",
+     "Size": 104458,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-16T14:49:59.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4443"
+    },
+    {
+     "Path": "season 3/veni_v_icomefromsc_on_Cursed_Temple_g4360.json",
+     "Name": "veni_v_icomefromsc_on_Cursed_Temple_g4360.json",
+     "Size": 122784,
+     "MimeType": "application/json",
+     "ModTime": "2026-12-13T00:58:23.000Z",
+     "IsDir": false,
+     "ID": "ladder-game-4360"
+    }
+   ]
   }
  ]
 }

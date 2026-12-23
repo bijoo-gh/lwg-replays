@@ -1,8 +1,8 @@
 {
   "collection_info": {
-    "timestamp": "2026-10-13T01:49:06.100387",
-    "total_replays": 1276,
-    "total_size": 480799038,
+    "timestamp": "2026-12-23T18:41:07.073650",
+    "total_replays": 1358,
+    "total_size": 503531913,
     "skipped_files": 1
   },
   "replays": [
@@ -41417,6 +41417,2630 @@
         "tournament_name": null,
         "tournament_type": null,
         "season": null,
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Aicy_v_Lagrange_on_Cursed_Temple_g3743.json",
+      "url": "ranked_replays/season 3/Aicy_v_Lagrange_on_Cursed_Temple_g3743.json",
+      "file_date": "2026-11-19T12:53:23.179Z",
+      "file_size": 554735,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "Aicy",
+          "team": 1,
+          "clan": "snort"
+        },
+        {
+          "name": "Lagrange",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.0",
+      "duration_seconds": 832,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "AustriaNoob_v_Shadow_Ruler_on_Cursed_Temple_g4525.json",
+      "url": "ranked_replays/season 3/AustriaNoob_v_Shadow_Ruler_on_Cursed_Temple_g4525.json",
+      "file_date": "2026-12-19T14:17:56.635Z",
+      "file_size": 244860,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "AustriaNoob",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 595,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "AustriaNoob_v_Shadow_Ruler_on_Ravaged_g4526.json",
+      "url": "ranked_replays/season 3/AustriaNoob_v_Shadow_Ruler_on_Ravaged_g4526.json",
+      "file_date": "2026-12-19T14:40:14.952Z",
+      "file_size": 148523,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "AustriaNoob",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 534,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "BraveHeart_v_SteveBallmer_on_Cursed_Temple_g4168.json",
+      "url": "ranked_replays/season 3/BraveHeart_v_SteveBallmer_on_Cursed_Temple_g4168.json",
+      "file_date": "2026-12-06T17:05:02.264Z",
+      "file_size": 331763,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "BraveHeart",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "SteveBallmer",
+          "team": 2,
+          "clan": "WAX"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 791,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "ConsciouslyEating_v_Rai97_on_Acadia_g3741.json",
+      "url": "ranked_replays/season 3/ConsciouslyEating_v_Rai97_on_Acadia_g3741.json",
+      "file_date": "2026-11-18T06:42:01.089Z",
+      "file_size": 515470,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "ConsciouslyEating",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Rai97",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.10.1",
+      "duration_seconds": 876,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Dames_v_Decagon_on_Xenos_g3849.json",
+      "url": "ranked_replays/season 3/Dames_v_Decagon_on_Xenos_g3849.json",
+      "file_date": "2026-11-22T21:35:59.138Z",
+      "file_size": 345572,
+      "map": "Xenos",
+      "players": [
+        {
+          "name": "Dames",
+          "team": 1,
+          "clan": "beeep"
+        },
+        {
+          "name": "Decagon",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 849,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Dames_v_Shadow_Ruler_on_Acadia_g4070.json",
+      "url": "ranked_replays/season 3/Dames_v_Shadow_Ruler_on_Acadia_g4070.json",
+      "file_date": "2026-12-02T20:15:41.212Z",
+      "file_size": 313874,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Dames",
+          "team": 1,
+          "clan": "beeep"
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 743,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Feed_me_jr_v_Shadow_Ruler_on_Ravaged_g4501.json",
+      "url": "ranked_replays/season 3/Feed_me_jr_v_Shadow_Ruler_on_Ravaged_g4501.json",
+      "file_date": "2026-12-18T13:50:52.357Z",
+      "file_size": 82082,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "Feed_me_jr",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 451,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Frostburnt_v_Rai97_on_Little_Ohana_g3756.json",
+      "url": "ranked_replays/season 3/Frostburnt_v_Rai97_on_Little_Ohana_g3756.json",
+      "file_date": "2026-11-20T01:04:49.341Z",
+      "file_size": 320204,
+      "map": "Little Ohana",
+      "players": [
+        {
+          "name": "Frostburnt",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Rai97",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 724,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Frostburnt_v_Sort_on_Cursed_Temple_g4058.json",
+      "url": "ranked_replays/season 3/Frostburnt_v_Sort_on_Cursed_Temple_g4058.json",
+      "file_date": "2026-12-02T18:51:32.068Z",
+      "file_size": 379414,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "Frostburnt",
+          "team": 1,
+          "clan": "N0OB"
+        },
+        {
+          "name": "Sort",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 961,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Frostburnt_v_Sort_on_Mirrored_Mire_LE_g4029.json",
+      "url": "ranked_replays/season 3/Frostburnt_v_Sort_on_Mirrored_Mire_LE_g4029.json",
+      "file_date": "2026-12-01T17:48:44.467Z",
+      "file_size": 159751,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "Frostburnt",
+          "team": 1,
+          "clan": "N0OB"
+        },
+        {
+          "name": "Sort",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 641,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_LoveSosa_on_Acadia_g3872.json",
+      "url": "ranked_replays/season 3/Haffey_v_LoveSosa_on_Acadia_g3872.json",
+      "file_date": "2026-11-24T05:01:38.968Z",
+      "file_size": 314651,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 618,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_LoveSosa_on_Cursed_Temple_g3848.json",
+      "url": "ranked_replays/season 3/Haffey_v_LoveSosa_on_Cursed_Temple_g3848.json",
+      "file_date": "2026-11-22T20:58:02.767Z",
+      "file_size": 419747,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 825,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_LoveSosa_on_Icecold_LE_g3874.json",
+      "url": "ranked_replays/season 3/Haffey_v_LoveSosa_on_Icecold_LE_g3874.json",
+      "file_date": "2026-11-24T05:27:58.355Z",
+      "file_size": 211966,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 588,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_LoveSosa_on_Little_Ohana_g3845.json",
+      "url": "ranked_replays/season 3/Haffey_v_LoveSosa_on_Little_Ohana_g3845.json",
+      "file_date": "2026-11-22T20:24:23.898Z",
+      "file_size": 359295,
+      "map": "Little Ohana",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 709,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_LoveSosa_on_Ravaged_g3785.json",
+      "url": "ranked_replays/season 3/Haffey_v_LoveSosa_on_Ravaged_g3785.json",
+      "file_date": "2026-11-20T18:26:01.621Z",
+      "file_size": 108165,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 252,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_LoveSosa_on_Silent_Fjord_g3846.json",
+      "url": "ranked_replays/season 3/Haffey_v_LoveSosa_on_Silent_Fjord_g3846.json",
+      "file_date": "2026-11-22T20:40:46.045Z",
+      "file_size": 98244,
+      "map": "Silent Fjord",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 251,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_LoveSosa_on_Silent_Fjord_g3873.json",
+      "url": "ranked_replays/season 3/Haffey_v_LoveSosa_on_Silent_Fjord_g3873.json",
+      "file_date": "2026-11-24T05:16:40.773Z",
+      "file_size": 192081,
+      "map": "Silent Fjord",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 412,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_Sort_on_Acadia_g4515.json",
+      "url": "ranked_replays/season 3/Haffey_v_Sort_on_Acadia_g4515.json",
+      "file_date": "2026-12-18T22:17:31.439Z",
+      "file_size": 160826,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "Sort",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 433,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_Sort_on_Acadia_g4516.json",
+      "url": "ranked_replays/season 3/Haffey_v_Sort_on_Acadia_g4516.json",
+      "file_date": "2026-12-18T22:27:56.527Z",
+      "file_size": 148713,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "Sort",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 432,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Haffey_v_Sort_on_Silent_Fjord_g4453.json",
+      "url": "ranked_replays/season 3/Haffey_v_Sort_on_Silent_Fjord_g4453.json",
+      "file_date": "2026-12-16T19:31:11.855Z",
+      "file_size": 263400,
+      "map": "Silent Fjord",
+      "players": [
+        {
+          "name": "Haffey",
+          "team": 1,
+          "clan": "beep"
+        },
+        {
+          "name": "Sort",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 713,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "KneezeyWhale_v_crayon_on_Little_Ohana_g3800.json",
+      "url": "ranked_replays/season 3/KneezeyWhale_v_crayon_on_Little_Ohana_g3800.json",
+      "file_date": "2026-11-21T04:43:55.792Z",
+      "file_size": 112267,
+      "map": "Little Ohana",
+      "players": [
+        {
+          "name": "KneezeyWhale",
+          "team": 1,
+          "clan": "IMGPDC"
+        },
+        {
+          "name": "crayon",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 403,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "KneezeyWhale_v_crayon_on_Little_Ohana_g3801.json",
+      "url": "ranked_replays/season 3/KneezeyWhale_v_crayon_on_Little_Ohana_g3801.json",
+      "file_date": "2026-11-21T04:54:20.279Z",
+      "file_size": 114695,
+      "map": "Little Ohana",
+      "players": [
+        {
+          "name": "KneezeyWhale",
+          "team": 1,
+          "clan": "IMGPDC"
+        },
+        {
+          "name": "crayon",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 301,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "KneezeyWhale_v_crayon_on_Ravaged_g3799.json",
+      "url": "ranked_replays/season 3/KneezeyWhale_v_crayon_on_Ravaged_g3799.json",
+      "file_date": "2026-11-21T04:28:17.176Z",
+      "file_size": 239540,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "KneezeyWhale",
+          "team": 1,
+          "clan": "IMGPDC"
+        },
+        {
+          "name": "crayon",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 581,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Liam12345_v_ConsciouslyEating_on_Cursed_Temple_g4576.json",
+      "url": "ranked_replays/season 3/Liam12345_v_ConsciouslyEating_on_Cursed_Temple_g4576.json",
+      "file_date": "2026-12-20T15:47:34.505Z",
+      "file_size": 106013,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "Liam12345",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "ConsciouslyEating",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 366,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_Aicy_on_Icecold_LE_g3753.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_Aicy_on_Icecold_LE_g3753.json",
+      "file_date": "2026-11-19T22:58:45.933Z",
+      "file_size": 219271,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Aicy",
+          "team": 2,
+          "clan": "snort"
+        }
+      ],
+      "game_version": "5.11.0",
+      "duration_seconds": 479,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_Aicy_on_Silent_Fjord_g4234.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_Aicy_on_Silent_Fjord_g4234.json",
+      "file_date": "2026-12-08T22:28:31.868Z",
+      "file_size": 286457,
+      "map": "Silent Fjord",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Aicy",
+          "team": 2,
+          "clan": "snort"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 584,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_Frostburnt_on_Little_Ohana_g3827.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_Frostburnt_on_Little_Ohana_g3827.json",
+      "file_date": "2026-11-22T02:27:59.362Z",
+      "file_size": 363998,
+      "map": "Little Ohana",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Frostburnt",
+          "team": 2,
+          "clan": "N0OB"
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 727,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_Frostburnt_on_Mirrored_Mire_LE_g3782.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_Frostburnt_on_Mirrored_Mire_LE_g3782.json",
+      "file_date": "2026-11-20T17:45:10.806Z",
+      "file_size": 330597,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Frostburnt",
+          "team": 2,
+          "clan": "N0OB"
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 641,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_Haffey_on_Icecold_LE_g3786.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_Haffey_on_Icecold_LE_g3786.json",
+      "file_date": "2026-11-20T18:39:44.203Z",
+      "file_size": 469282,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Haffey",
+          "team": 2,
+          "clan": "beep"
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 898,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_Haffey_on_Silent_Fjord_g3847.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_Haffey_on_Silent_Fjord_g3847.json",
+      "file_date": "2026-11-22T20:47:35.942Z",
+      "file_size": 99767,
+      "map": "Silent Fjord",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Haffey",
+          "team": 2,
+          "clan": "beep"
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 270,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_Shadow_Ruler_on_Icecold_LE_g4155.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_Shadow_Ruler_on_Icecold_LE_g4155.json",
+      "file_date": "2026-12-06T07:56:48.476Z",
+      "file_size": 341018,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 674,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4064.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4064.json",
+      "file_date": "2026-12-02T19:41:58.672Z",
+      "file_size": 339858,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 748,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_Shadow_Ruler_on_Ravaged_g4471.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_Shadow_Ruler_on_Ravaged_g4471.json",
+      "file_date": "2026-12-17T17:36:52.489Z",
+      "file_size": 67201,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 384,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_giorgichad_on_Silent_Fjord_g4566.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_giorgichad_on_Silent_Fjord_g4566.json",
+      "file_date": "2026-12-20T08:47:57.811Z",
+      "file_size": 413680,
+      "map": "Silent Fjord",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "giorgichad",
+          "team": 2,
+          "clan": "RTChad"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 811,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LoveSosa_v_itzJ_on_Cursed_Temple_g3754.json",
+      "url": "ranked_replays/season 3/LoveSosa_v_itzJ_on_Cursed_Temple_g3754.json",
+      "file_date": "2026-11-19T23:18:37.166Z",
+      "file_size": 398695,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "LoveSosa",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "itzJ",
+          "team": 2,
+          "clan": "BestOf"
+        }
+      ],
+      "game_version": "5.11.0",
+      "duration_seconds": 684,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "LucrativeGalbani_v_crayon_on_Mirrored_Mire_LE_g3803.json",
+      "url": "ranked_replays/season 3/LucrativeGalbani_v_crayon_on_Mirrored_Mire_LE_g3803.json",
+      "file_date": "2026-11-21T05:05:54.840Z",
+      "file_size": 210904,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "LucrativeGalbani",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "crayon",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 641,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Nooobmaster69_v_Shadow_Ruler_on_Acadia_g4673.json",
+      "url": "ranked_replays/season 3/Nooobmaster69_v_Shadow_Ruler_on_Acadia_g4673.json",
+      "file_date": "2026-12-23T13:29:15.736Z",
+      "file_size": 425800,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Nooobmaster69",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 1220,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Object_v_Lagrange_on_Acadia_g4609.json",
+      "url": "ranked_replays/season 3/Object_v_Lagrange_on_Acadia_g4609.json",
+      "file_date": "2026-12-21T01:59:57.693Z",
+      "file_size": 289338,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Object",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Lagrange",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 666,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Object_v_Lagrange_on_Ravaged_g4610.json",
+      "url": "ranked_replays/season 3/Object_v_Lagrange_on_Ravaged_g4610.json",
+      "file_date": "2026-12-21T02:19:51.401Z",
+      "file_size": 469555,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "Object",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Lagrange",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 888,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Rai97_v_crayon_on_Cursed_Temple_g3768.json",
+      "url": "ranked_replays/season 3/Rai97_v_crayon_on_Cursed_Temple_g3768.json",
+      "file_date": "2026-11-20T04:28:50.858Z",
+      "file_size": 228572,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "Rai97",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "crayon",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 498,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "SatCitAnanda_v_Shadow_Ruler_on_Ravaged_g4623.json",
+      "url": "ranked_replays/season 3/SatCitAnanda_v_Shadow_Ruler_on_Ravaged_g4623.json",
+      "file_date": "2026-12-21T20:19:15.761Z",
+      "file_size": 91470,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "SatCitAnanda",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 326,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Shadow_Ruler_v_Antyy2012_on_Mirrored_Mire_LE_g4660.json",
+      "url": "ranked_replays/season 3/Shadow_Ruler_v_Antyy2012_on_Mirrored_Mire_LE_g4660.json",
+      "file_date": "2026-12-22T19:56:52.292Z",
+      "file_size": 178112,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "Shadow_Ruler",
+          "team": 1,
+          "clan": "IDEAL"
+        },
+        {
+          "name": "Antyy2012",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 454,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Shadow_Ruler_v_AustriaNoob_on_Xenos_g4527.json",
+      "url": "ranked_replays/season 3/Shadow_Ruler_v_AustriaNoob_on_Xenos_g4527.json",
+      "file_date": "2026-12-19T14:54:19.245Z",
+      "file_size": 49407,
+      "map": "Xenos",
+      "players": [
+        {
+          "name": "Shadow_Ruler",
+          "team": 1,
+          "clan": "IDEAL"
+        },
+        {
+          "name": "AustriaNoob",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 195,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Shadow_Ruler_v_Azeroth_on_Mirrored_Mire_LE_g4363.json",
+      "url": "ranked_replays/season 3/Shadow_Ruler_v_Azeroth_on_Mirrored_Mire_LE_g4363.json",
+      "file_date": "2026-12-13T08:22:43.062Z",
+      "file_size": 47807,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "Shadow_Ruler",
+          "team": 1,
+          "clan": "IDEAL"
+        },
+        {
+          "name": "Azeroth",
+          "team": 2,
+          "clan": "UNIT"
+        }
+      ],
+      "game_version": "5.12.0",
+      "duration_seconds": 232,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Shadow_Ruler_v_BraveHeart_on_Cursed_Temple_g4343.json",
+      "url": "ranked_replays/season 3/Shadow_Ruler_v_BraveHeart_on_Cursed_Temple_g4343.json",
+      "file_date": "2026-12-12T15:35:49.917Z",
+      "file_size": 262151,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "Shadow_Ruler",
+          "team": 1,
+          "clan": "IDEAL"
+        },
+        {
+          "name": "BraveHeart",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.12.0",
+      "duration_seconds": 804,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Shadow_Ruler_v_LoveSosa_on_Little_Ohana_g4154.json",
+      "url": "ranked_replays/season 3/Shadow_Ruler_v_LoveSosa_on_Little_Ohana_g4154.json",
+      "file_date": "2026-12-06T07:40:23.840Z",
+      "file_size": 316352,
+      "map": "Little Ohana",
+      "players": [
+        {
+          "name": "Shadow_Ruler",
+          "team": 1,
+          "clan": "IDEAL"
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 621,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Shadow_Ruler_v_TheDarkRealm_on_Little_Ohana_g4153.json",
+      "url": "ranked_replays/season 3/Shadow_Ruler_v_TheDarkRealm_on_Little_Ohana_g4153.json",
+      "file_date": "2026-12-06T07:27:34.712Z",
+      "file_size": 211279,
+      "map": "Little Ohana",
+      "players": [
+        {
+          "name": "Shadow_Ruler",
+          "team": 1,
+          "clan": "IDEAL"
+        },
+        {
+          "name": "TheDarkRealm",
+          "team": 2,
+          "clan": "NOX"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 460,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Shadow_Ruler_v_veni_on_Acadia_g4507.json",
+      "url": "ranked_replays/season 3/Shadow_Ruler_v_veni_on_Acadia_g4507.json",
+      "file_date": "2026-12-18T17:33:57.957Z",
+      "file_size": 261656,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Shadow_Ruler",
+          "team": 1,
+          "clan": "IDEAL"
+        },
+        {
+          "name": "veni",
+          "team": 2,
+          "clan": "Div4"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 575,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_AustriaNoob_on_Acadia_g4529.json",
+      "url": "ranked_replays/season 3/Sort_v_AustriaNoob_on_Acadia_g4529.json",
+      "file_date": "2026-12-19T14:59:01.384Z",
+      "file_size": 357887,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "AustriaNoob",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 800,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_Baks_on_Acadia_g4177.json",
+      "url": "ranked_replays/season 3/Sort_v_Baks_on_Acadia_g4177.json",
+      "file_date": "2026-12-06T20:26:42.951Z",
+      "file_size": 476619,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Baks",
+          "team": 2,
+          "clan": "Pengy"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 697,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_BraveHeart_on_Ravaged_g4420.json",
+      "url": "ranked_replays/season 3/Sort_v_BraveHeart_on_Ravaged_g4420.json",
+      "file_date": "2026-12-15T18:09:22.909Z",
+      "file_size": 177534,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "BraveHeart",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 665,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_Haffey_on_Icecold_LE_g4533.json",
+      "url": "ranked_replays/season 3/Sort_v_Haffey_on_Icecold_LE_g4533.json",
+      "file_date": "2026-12-19T16:52:40.308Z",
+      "file_size": 402166,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Haffey",
+          "team": 2,
+          "clan": "beep"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 932,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_Haffey_on_Ravaged_g4037.json",
+      "url": "ranked_replays/season 3/Sort_v_Haffey_on_Ravaged_g4037.json",
+      "file_date": "2026-12-02T00:03:29.463Z",
+      "file_size": 388458,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Haffey",
+          "team": 2,
+          "clan": "beep"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 990,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_Haffey_on_Silent_Fjord_g4514.json",
+      "url": "ranked_replays/season 3/Sort_v_Haffey_on_Silent_Fjord_g4514.json",
+      "file_date": "2026-12-18T21:59:57.652Z",
+      "file_size": 190233,
+      "map": "Silent Fjord",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Haffey",
+          "team": 2,
+          "clan": "beep"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 532,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_Object_on_Acadia_g4603.json",
+      "url": "ranked_replays/season 3/Sort_v_Object_on_Acadia_g4603.json",
+      "file_date": "2026-12-20T21:48:47.275Z",
+      "file_size": 386411,
+      "map": "Acadia",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Object",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 949,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_Object_on_Ravaged_g4606.json",
+      "url": "ranked_replays/season 3/Sort_v_Object_on_Ravaged_g4606.json",
+      "file_date": "2026-12-20T23:45:55.987Z",
+      "file_size": 333094,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Object",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 847,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_Shadow_Ruler_on_Xenos_g4659.json",
+      "url": "ranked_replays/season 3/Sort_v_Shadow_Ruler_on_Xenos_g4659.json",
+      "file_date": "2026-12-22T19:46:10.849Z",
+      "file_size": 109290,
+      "map": "Xenos",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 332,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_icomefromsc_on_Icecold_LE_g4232.json",
+      "url": "ranked_replays/season 3/Sort_v_icomefromsc_on_Icecold_LE_g4232.json",
+      "file_date": "2026-12-08T21:52:26.653Z",
+      "file_size": 235023,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "icomefromsc",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 736,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "Sort_v_icomefromsc_on_Xenos_g4231.json",
+      "url": "ranked_replays/season 3/Sort_v_icomefromsc_on_Xenos_g4231.json",
+      "file_date": "2026-12-08T21:30:22.655Z",
+      "file_size": 210900,
+      "map": "Xenos",
+      "players": [
+        {
+          "name": "Sort",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "icomefromsc",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 577,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "SteveBallmer_v_BraveHeart_on_Icecold_LE_g4353.json",
+      "url": "ranked_replays/season 3/SteveBallmer_v_BraveHeart_on_Icecold_LE_g4353.json",
+      "file_date": "2026-12-12T19:08:01.069Z",
+      "file_size": 200884,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "SteveBallmer",
+          "team": 1,
+          "clan": "WAX"
+        },
+        {
+          "name": "BraveHeart",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.12.0",
+      "duration_seconds": 594,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "SteveBallmer_v_BraveHeart_on_Mirrored_Mire_LE_g4203.json",
+      "url": "ranked_replays/season 3/SteveBallmer_v_BraveHeart_on_Mirrored_Mire_LE_g4203.json",
+      "file_date": "2026-12-07T18:49:43.181Z",
+      "file_size": 273532,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "SteveBallmer",
+          "team": 1,
+          "clan": "WAX"
+        },
+        {
+          "name": "BraveHeart",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 526,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "SteveBallmer_v_COl_on_Icecold_LE_g4264.json",
+      "url": "ranked_replays/season 3/SteveBallmer_v_COl_on_Icecold_LE_g4264.json",
+      "file_date": "2026-12-09T23:50:20.738Z",
+      "file_size": 159328,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "SteveBallmer",
+          "team": 1,
+          "clan": "WAX"
+        },
+        {
+          "name": "COl",
+          "team": 2,
+          "clan": "WAX"
+        }
+      ],
+      "game_version": "5.12.0",
+      "duration_seconds": 581,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "SteveBallmer_v_EpicPlants_on_Xenos_g4094.json",
+      "url": "ranked_replays/season 3/SteveBallmer_v_EpicPlants_on_Xenos_g4094.json",
+      "file_date": "2026-12-03T22:11:43.433Z",
+      "file_size": 557598,
+      "map": "Xenos",
+      "players": [
+        {
+          "name": "SteveBallmer",
+          "team": 1,
+          "clan": "WAX"
+        },
+        {
+          "name": "EpicPlants",
+          "team": 2,
+          "clan": "WAX"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 1014,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "TheDarkRealm_v_Shadow_Ruler_on_Icecold_LE_g3895.json",
+      "url": "ranked_replays/season 3/TheDarkRealm_v_Shadow_Ruler_on_Icecold_LE_g3895.json",
+      "file_date": "2026-11-25T13:31:28.010Z",
+      "file_size": 167752,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "TheDarkRealm",
+          "team": 1,
+          "clan": "NOX"
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 384,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "TheDarkRealm_v_Shadow_Ruler_on_Little_Ohana_g3896.json",
+      "url": "ranked_replays/season 3/TheDarkRealm_v_Shadow_Ruler_on_Little_Ohana_g3896.json",
+      "file_date": "2026-11-25T13:41:28.503Z",
+      "file_size": 174307,
+      "map": "Little Ohana",
+      "players": [
+        {
+          "name": "TheDarkRealm",
+          "team": 1,
+          "clan": "NOX"
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 346,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "TheDarkRealm_v_Shadow_Ruler_on_Silent_Fjord_g3891.json",
+      "url": "ranked_replays/season 3/TheDarkRealm_v_Shadow_Ruler_on_Silent_Fjord_g3891.json",
+      "file_date": "2026-11-25T08:59:33.905Z",
+      "file_size": 189084,
+      "map": "Silent Fjord",
+      "players": [
+        {
+          "name": "TheDarkRealm",
+          "team": 1,
+          "clan": "NOX"
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 321,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "TheWorker_v_LoveSosa_on_Mirrored_Mire_LE_g4136.json",
+      "url": "ranked_replays/season 3/TheWorker_v_LoveSosa_on_Mirrored_Mire_LE_g4136.json",
+      "file_date": "2026-12-05T20:24:24.666Z",
+      "file_size": 324301,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "TheWorker",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 605,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "azax_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4042.json",
+      "url": "ranked_replays/season 3/azax_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4042.json",
+      "file_date": "2026-12-02T09:05:01.905Z",
+      "file_size": 41627,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "azax",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 134,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "bijoo_v_DinoDieno_on_Icecold_LE_g3844.json",
+      "url": "ranked_replays/season 3/bijoo_v_DinoDieno_on_Icecold_LE_g3844.json",
+      "file_date": "2026-11-22T19:56:15.119Z",
+      "file_size": 622205,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "bijoo",
+          "team": 1,
+          "clan": "Smiley"
+        },
+        {
+          "name": "DinoDieno",
+          "team": 2,
+          "clan": "Syn"
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 1751,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "bijoo_v_Frostburnt_on_Icecold_LE_g3825.json",
+      "url": "ranked_replays/season 3/bijoo_v_Frostburnt_on_Icecold_LE_g3825.json",
+      "file_date": "2026-11-22T02:04:21.542Z",
+      "file_size": 431204,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "bijoo",
+          "team": 1,
+          "clan": "Smiley"
+        },
+        {
+          "name": "Frostburnt",
+          "team": 2,
+          "clan": "N0OB"
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 1090,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "bijoo_v_MKP_on_Silent_Fjord_g3909.json",
+      "url": "ranked_replays/season 3/bijoo_v_MKP_on_Silent_Fjord_g3909.json",
+      "file_date": "2026-11-25T22:20:33.060Z",
+      "file_size": 338496,
+      "map": "Silent Fjord",
+      "players": [
+        {
+          "name": "bijoo",
+          "team": 1,
+          "clan": "Smiley"
+        },
+        {
+          "name": "MKP",
+          "team": 2,
+          "clan": "Div4"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 870,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "bijoo_v_Sort_on_Mirrored_Mire_LE_g4358.json",
+      "url": "ranked_replays/season 3/bijoo_v_Sort_on_Mirrored_Mire_LE_g4358.json",
+      "file_date": "2026-12-12T23:42:10.137Z",
+      "file_size": 561263,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "bijoo",
+          "team": 1,
+          "clan": "Smiley"
+        },
+        {
+          "name": "Sort",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.12.0",
+      "duration_seconds": 1311,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "crayon_v_BRUH1000_on_Ravaged_g3795.json",
+      "url": "ranked_replays/season 3/crayon_v_BRUH1000_on_Ravaged_g3795.json",
+      "file_date": "2026-11-21T03:39:26.540Z",
+      "file_size": 37922,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "crayon",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "BRUH1000",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 214,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "frodo_baggins_v_tzonny97_on_Ravaged_g3788.json",
+      "url": "ranked_replays/season 3/frodo_baggins_v_tzonny97_on_Ravaged_g3788.json",
+      "file_date": "2026-11-20T22:21:13.683Z",
+      "file_size": 88055,
+      "map": "Ravaged",
+      "players": [
+        {
+          "name": "frodo_baggins",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "tzonny97",
+          "team": 2,
+          "clan": "NOX"
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 277,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "icomefromsc_v_EpicPlants_on_Icecold_LE_g4038.json",
+      "url": "ranked_replays/season 3/icomefromsc_v_EpicPlants_on_Icecold_LE_g4038.json",
+      "file_date": "2026-12-02T00:25:04.363Z",
+      "file_size": 838836,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "icomefromsc",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "EpicPlants",
+          "team": 2,
+          "clan": "WAX"
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 1861,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "icomefromsc_v_LoveSosa_on_Icecold_LE_g4035.json",
+      "url": "ranked_replays/season 3/icomefromsc_v_LoveSosa_on_Icecold_LE_g4035.json",
+      "file_date": "2026-12-01T22:48:57.703Z",
+      "file_size": 492397,
+      "map": "Icecold LE",
+      "players": [
+        {
+          "name": "icomefromsc",
+          "team": 1,
+          "clan": ""
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 950,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "itzJ_v_LoveSosa_on_Little_Ohana_g3755.json",
+      "url": "ranked_replays/season 3/itzJ_v_LoveSosa_on_Little_Ohana_g3755.json",
+      "file_date": "2026-11-19T23:51:35.216Z",
+      "file_size": 444764,
+      "map": "Little Ohana",
+      "players": [
+        {
+          "name": "itzJ",
+          "team": 1,
+          "clan": "BestOf"
+        },
+        {
+          "name": "LoveSosa",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.0",
+      "duration_seconds": 767,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "itzJ_v_icomefromsc_on_Mirrored_Mire_LE_g4036.json",
+      "url": "ranked_replays/season 3/itzJ_v_icomefromsc_on_Mirrored_Mire_LE_g4036.json",
+      "file_date": "2026-12-01T23:12:07.144Z",
+      "file_size": 510183,
+      "map": "Mirrored Mire LE",
+      "players": [
+        {
+          "name": "itzJ",
+          "team": 1,
+          "clan": "BestOf"
+        },
+        {
+          "name": "icomefromsc",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.2",
+      "duration_seconds": 1118,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "tzonny97_v_frodo_baggins_on_Cursed_Temple_g3775.json",
+      "url": "ranked_replays/season 3/tzonny97_v_frodo_baggins_on_Cursed_Temple_g3775.json",
+      "file_date": "2026-11-20T15:36:48.052Z",
+      "file_size": 166202,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "tzonny97",
+          "team": 1,
+          "clan": "NOX"
+        },
+        {
+          "name": "frodo_baggins",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.11.1",
+      "duration_seconds": 308,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "veni_v_Shadow_Ruler_on_Cursed_Temple_g4443.json",
+      "url": "ranked_replays/season 3/veni_v_Shadow_Ruler_on_Cursed_Temple_g4443.json",
+      "file_date": "2026-12-16T14:49:59.091Z",
+      "file_size": 104458,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "veni",
+          "team": 1,
+          "clan": "Div4"
+        },
+        {
+          "name": "Shadow_Ruler",
+          "team": 2,
+          "clan": "IDEAL"
+        }
+      ],
+      "game_version": "5.13.0",
+      "duration_seconds": 420,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
+        "week": null,
+        "stage": null,
+        "group": null,
+        "match_info": null
+      }
+    },
+    {
+      "filename": "veni_v_icomefromsc_on_Cursed_Temple_g4360.json",
+      "url": "ranked_replays/season 3/veni_v_icomefromsc_on_Cursed_Temple_g4360.json",
+      "file_date": "2026-12-13T00:58:23.787Z",
+      "file_size": 122784,
+      "map": "Cursed Temple",
+      "players": [
+        {
+          "name": "veni",
+          "team": 1,
+          "clan": "Div4"
+        },
+        {
+          "name": "icomefromsc",
+          "team": 2,
+          "clan": ""
+        }
+      ],
+      "game_version": "5.12.0",
+      "duration_seconds": 428,
+      "tournament_info": {
+        "is_tournament": false,
+        "tournament_path": "ranked_replays/season 3",
+        "tournament_name": "Ranked Ladder Season 3",
+        "tournament_type": "Ranked Ladder",
+        "season": "3",
         "week": null,
         "stage": null,
         "group": null,

@@ -20,6 +20,7 @@
     --chip-amber-bg:  #fef3c7;  --chip-amber-ink:  #92400e;
     --chip-green-bg:  #dcfce7;  --chip-green-ink:  #166534;
     --chip-violet-bg: #ede9fe;  --chip-violet-ink: #5b21b6;
+    --chip-teal-bg:   #ccfbf1;  --chip-teal-ink:   #115e59;
     --chip-gray-bg:   #f0efec;  --chip-gray-ink:   #52514e;
     --shadow: 0 1px 2px rgba(11, 11, 11, 0.05);
 }
@@ -45,6 +46,7 @@
         --chip-amber-bg:  #4a3508;  --chip-amber-ink:  #fcd34d;
         --chip-green-bg:  #0e3a1d;  --chip-green-ink:  #86efac;
         --chip-violet-bg: #322368;  --chip-violet-ink: #c4b5fd;
+        --chip-teal-bg:   #134e4a;  --chip-teal-ink:   #5eead4;
         --chip-gray-bg:   #2c2c2a;  --chip-gray-ink:   #c3c2b7;
         --shadow: none;
     }
@@ -211,6 +213,7 @@ a { color: var(--accent-ink); }
 .tournament-badge.cup           { background: var(--chip-amber-bg);  color: var(--chip-amber-ink); }
 .tournament-badge.global-league { background: var(--chip-green-bg);  color: var(--chip-green-ink); }
 .tournament-badge.lwg500        { background: var(--chip-violet-bg); color: var(--chip-violet-ink); }
+.tournament-badge.ranked        { background: var(--chip-teal-bg);   color: var(--chip-teal-ink); }
 .tournament-badge.default       { background: var(--chip-gray-bg);   color: var(--chip-gray-ink); }
 
 /* ---------- row download button ---------- */

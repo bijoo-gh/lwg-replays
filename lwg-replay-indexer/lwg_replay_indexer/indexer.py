@@ -189,6 +189,16 @@ class ReplayIndexer:
                 'tournament_name': f'LWG 500 {year}' if year else 'LWG 500',
             })
 
+        elif dirs and dirs[0].lower() == 'ranked_replays':
+            # In-game ladder replays (LWG 5.10+): ranked_replays/season N/...
+            tournament_info.update({
+                'is_tournament': False,
+                'tournament_type': 'Ranked Ladder',
+                'tournament_name': (f'Ranked Ladder Season {season}'
+                                    if season else 'Ranked Ladder'),
+                'season': season,
+            })
+
         elif 'showmatch' in str(rel_path).lower():
             tournament_info.update({
                 'is_tournament': False,

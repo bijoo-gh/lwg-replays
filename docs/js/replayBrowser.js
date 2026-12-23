@@ -302,6 +302,7 @@ class ReplayBrowser {
             'Closed Event Cup': 'cup',
             'Global League': 'global-league',
             'LWG500': 'lwg500',
+            'Ranked Ladder': 'ranked',
         };
         return classMap[type] || 'default';
     }

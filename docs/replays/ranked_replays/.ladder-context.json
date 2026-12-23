@@ -1,0 +1,1396 @@
+{
+ "season 3/Aicy_v_Lagrange_on_Cursed_Temple_g3743.json": {
+  "fetchedWith": "guest",
+  "gameId": 3743,
+  "map": "Cursed Temple",
+  "mmrChange": -45,
+  "playerIds": [
+   149,
+   191860
+  ],
+  "players": [
+   "Aicy",
+   "Lagrange"
+  ],
+  "resultRecorded": "2026-11-19T13:08:53.000Z",
+  "seasonId": 3,
+  "winner": "Aicy"
+ },
+ "season 3/AustriaNoob_v_Shadow_Ruler_on_Cursed_Temple_g4525.json": {
+  "fetchedWith": "guest",
+  "gameId": 4525,
+  "map": "Cursed Temple",
+  "mmrChange": -4,
+  "playerIds": [
+   184999,
+   189990
+  ],
+  "players": [
+   "AustriaNoob",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-19T14:32:06.000Z",
+  "seasonId": 3,
+  "winner": "AustriaNoob"
+ },
+ "season 3/AustriaNoob_v_Shadow_Ruler_on_Ravaged_g4526.json": {
+  "fetchedWith": "guest",
+  "gameId": 4526,
+  "map": "Ravaged",
+  "mmrChange": -3,
+  "playerIds": [
+   184999,
+   189990
+  ],
+  "players": [
+   "AustriaNoob",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-19T14:53:16.000Z",
+  "seasonId": 3,
+  "winner": "AustriaNoob"
+ },
+ "season 3/BraveHeart_v_SteveBallmer_on_Cursed_Temple_g4168.json": {
+  "fetchedWith": "guest",
+  "gameId": 4168,
+  "map": "Cursed Temple",
+  "mmrChange": 20,
+  "playerIds": [
+   187498,
+   191953
+  ],
+  "players": [
+   "BraveHeart",
+   "SteveBallmer"
+  ],
+  "resultRecorded": "2026-12-06T17:21:59.000Z",
+  "seasonId": 3,
+  "winner": "SteveBallmer"
+ },
+ "season 3/ConsciouslyEating_v_Rai97_on_Acadia_g3741.json": {
+  "fetchedWith": "guest",
+  "gameId": 3741,
+  "map": "Acadia",
+  "mmrChange": -3,
+  "playerIds": [
+   165185,
+   190521
+  ],
+  "players": [
+   "ConsciouslyEating",
+   "Rai97"
+  ],
+  "resultRecorded": "2026-11-18T07:00:20.000Z",
+  "seasonId": 3,
+  "winner": "ConsciouslyEating"
+ },
+ "season 3/Dames_v_Decagon_on_Xenos_g3849.json": {
+  "fetchedWith": "account login",
+  "gameId": 3849,
+  "map": "Xenos",
+  "mmrChange": 39,
+  "playerIds": [
+   169354,
+   96566
+  ],
+  "players": [
+   "Dames",
+   "Decagon"
+  ],
+  "resultRecorded": "2026-11-22T21:53:36.000Z",
+  "seasonId": 3,
+  "winner": "Dames"
+ },
+ "season 3/Dames_v_Shadow_Ruler_on_Acadia_g4070.json": {
+  "fetchedWith": "guest",
+  "gameId": 4070,
+  "map": "Acadia",
+  "mmrChange": -6,
+  "playerIds": [
+   169354,
+   189990
+  ],
+  "players": [
+   "Dames",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-02T20:30:42.000Z",
+  "seasonId": 3,
+  "winner": "Dames"
+ },
+ "season 3/Feed_me_jr_v_Shadow_Ruler_on_Ravaged_g4501.json": {
+  "fetchedWith": "guest",
+  "gameId": 4501,
+  "map": "Ravaged",
+  "mmrChange": 3,
+  "playerIds": [
+   191438,
+   189990
+  ],
+  "players": [
+   "Feed_me_jr",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-18T14:02:34.000Z",
+  "seasonId": 3,
+  "winner": "Shadow_Ruler"
+ },
+ "season 3/Frostburnt_v_Rai97_on_Little_Ohana_g3756.json": {
+  "fetchedWith": "account login",
+  "gameId": 3756,
+  "map": "Little Ohana",
+  "mmrChange": 29,
+  "playerIds": [
+   191784,
+   190521
+  ],
+  "players": [
+   "Frostburnt",
+   "Rai97"
+  ],
+  "resultRecorded": "2026-11-20T01:19:57.000Z",
+  "seasonId": 3,
+  "winner": "Rai97"
+ },
+ "season 3/Frostburnt_v_Sort_on_Cursed_Temple_g4058.json": {
+  "fetchedWith": "guest",
+  "gameId": 4058,
+  "map": "Cursed Temple",
+  "mmrChange": -7,
+  "playerIds": [
+   191784,
+   178765
+  ],
+  "players": [
+   "Frostburnt",
+   "Sort"
+  ],
+  "resultRecorded": "2026-12-02T19:10:37.000Z",
+  "seasonId": 3,
+  "winner": "Sort"
+ },
+ "season 3/Frostburnt_v_Sort_on_Mirrored_Mire_LE_g4029.json": {
+  "fetchedWith": "guest",
+  "gameId": 4029,
+  "map": "Mirrored Mire LE",
+  "mmrChange": -7,
+  "playerIds": [
+   191784,
+   178765
+  ],
+  "players": [
+   "Frostburnt",
+   "Sort"
+  ],
+  "resultRecorded": "2026-12-01T18:03:21.000Z",
+  "seasonId": 3,
+  "winner": "Sort"
+ },
+ "season 3/Haffey_v_LoveSosa_on_Acadia_g3872.json": {
+  "fetchedWith": "guest",
+  "gameId": 3872,
+  "map": "Acadia",
+  "mmrChange": -5,
+  "playerIds": [
+   68135,
+   172134
+  ],
+  "players": [
+   "Haffey",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-11-24T05:13:14.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Haffey_v_LoveSosa_on_Cursed_Temple_g3848.json": {
+  "fetchedWith": "guest",
+  "gameId": 3848,
+  "map": "Cursed Temple",
+  "mmrChange": -5,
+  "playerIds": [
+   68135,
+   172134
+  ],
+  "players": [
+   "Haffey",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-11-22T21:13:03.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Haffey_v_LoveSosa_on_Icecold_LE_g3874.json": {
+  "fetchedWith": "guest",
+  "gameId": 3874,
+  "map": "Icecold LE",
+  "mmrChange": -4,
+  "playerIds": [
+   68135,
+   172134
+  ],
+  "players": [
+   "Haffey",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-11-24T05:39:00.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Haffey_v_LoveSosa_on_Little_Ohana_g3845.json": {
+  "fetchedWith": "guest",
+  "gameId": 3845,
+  "map": "Little Ohana",
+  "mmrChange": -7,
+  "playerIds": [
+   68135,
+   172134
+  ],
+  "players": [
+   "Haffey",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-11-22T20:37:10.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Haffey_v_LoveSosa_on_Ravaged_g3785.json": {
+  "fetchedWith": "guest",
+  "gameId": 3785,
+  "map": "Ravaged",
+  "mmrChange": -9,
+  "playerIds": [
+   68135,
+   172134
+  ],
+  "players": [
+   "Haffey",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-11-20T18:30:36.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Haffey_v_LoveSosa_on_Silent_Fjord_g3846.json": {
+  "fetchedWith": "guest",
+  "gameId": 3846,
+  "map": "Silent Fjord",
+  "mmrChange": -6,
+  "playerIds": [
+   68135,
+   172134
+  ],
+  "players": [
+   "Haffey",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-11-22T20:45:27.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Haffey_v_LoveSosa_on_Silent_Fjord_g3873.json": {
+  "fetchedWith": "guest",
+  "gameId": 3873,
+  "map": "Silent Fjord",
+  "mmrChange": -4,
+  "playerIds": [
+   68135,
+   172134
+  ],
+  "players": [
+   "Haffey",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-11-24T05:24:29.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Haffey_v_Sort_on_Acadia_g4515.json": {
+  "fetchedWith": "guest",
+  "gameId": 4515,
+  "map": "Acadia",
+  "mmrChange": -2,
+  "playerIds": [
+   68135,
+   178765
+  ],
+  "players": [
+   "Haffey",
+   "Sort"
+  ],
+  "resultRecorded": "2026-12-18T22:25:18.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Haffey_v_Sort_on_Acadia_g4516.json": {
+  "fetchedWith": "guest",
+  "gameId": 4516,
+  "map": "Acadia",
+  "mmrChange": -1,
+  "playerIds": [
+   68135,
+   178765
+  ],
+  "players": [
+   "Haffey",
+   "Sort"
+  ],
+  "resultRecorded": "2026-12-18T22:35:42.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Haffey_v_Sort_on_Silent_Fjord_g4453.json": {
+  "fetchedWith": "guest",
+  "gameId": 4453,
+  "map": "Silent Fjord",
+  "mmrChange": -2,
+  "playerIds": [
+   68135,
+   178765
+  ],
+  "players": [
+   "Haffey",
+   "Sort"
+  ],
+  "resultRecorded": "2026-12-16T19:44:05.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/KneezeyWhale_v_crayon_on_Little_Ohana_g3800.json": {
+  "fetchedWith": "guest",
+  "gameId": 3800,
+  "map": "Little Ohana",
+  "mmrChange": -25,
+  "playerIds": [
+   189229,
+   185314
+  ],
+  "players": [
+   "KneezeyWhale",
+   "crayon"
+  ],
+  "resultRecorded": "2026-11-21T04:52:12.000Z",
+  "seasonId": 3,
+  "winner": "crayon"
+ },
+ "season 3/KneezeyWhale_v_crayon_on_Little_Ohana_g3801.json": {
+  "fetchedWith": "guest",
+  "gameId": 3801,
+  "map": "Little Ohana",
+  "mmrChange": -19,
+  "playerIds": [
+   189229,
+   185314
+  ],
+  "players": [
+   "KneezeyWhale",
+   "crayon"
+  ],
+  "resultRecorded": "2026-11-21T05:01:42.000Z",
+  "seasonId": 3,
+  "winner": "crayon"
+ },
+ "season 3/KneezeyWhale_v_crayon_on_Ravaged_g3799.json": {
+  "fetchedWith": "guest",
+  "gameId": 3799,
+  "map": "Ravaged",
+  "mmrChange": -35,
+  "playerIds": [
+   189229,
+   185314
+  ],
+  "players": [
+   "KneezeyWhale",
+   "crayon"
+  ],
+  "resultRecorded": "2026-11-21T04:41:30.000Z",
+  "seasonId": 3,
+  "winner": "crayon"
+ },
+ "season 3/Liam12345_v_ConsciouslyEating_on_Cursed_Temple_g4576.json": {
+  "fetchedWith": "guest",
+  "gameId": 4576,
+  "map": "Cursed Temple",
+  "mmrChange": -1,
+  "playerIds": [
+   191621,
+   165185
+  ],
+  "players": [
+   "Liam12345",
+   "ConsciouslyEating"
+  ],
+  "resultRecorded": "2026-12-20T15:55:57.000Z",
+  "seasonId": 3,
+  "winner": "ConsciouslyEating"
+ },
+ "season 3/LoveSosa_v_Aicy_on_Icecold_LE_g3753.json": {
+  "fetchedWith": "guest",
+  "gameId": 3753,
+  "map": "Icecold LE",
+  "mmrChange": -35,
+  "playerIds": [
+   172134,
+   149
+  ],
+  "players": [
+   "LoveSosa",
+   "Aicy"
+  ],
+  "resultRecorded": "2026-11-19T23:07:31.000Z",
+  "seasonId": 3,
+  "winner": "Aicy"
+ },
+ "season 3/LoveSosa_v_Aicy_on_Silent_Fjord_g4234.json": {
+  "fetchedWith": "guest",
+  "gameId": 4234,
+  "map": "Silent Fjord",
+  "mmrChange": -10,
+  "playerIds": [
+   172134,
+   149
+  ],
+  "players": [
+   "LoveSosa",
+   "Aicy"
+  ],
+  "resultRecorded": "2026-12-08T22:39:32.000Z",
+  "seasonId": 3,
+  "winner": "Aicy"
+ },
+ "season 3/LoveSosa_v_Frostburnt_on_Little_Ohana_g3827.json": {
+  "fetchedWith": "guest",
+  "gameId": 3827,
+  "map": "Little Ohana",
+  "mmrChange": -16,
+  "playerIds": [
+   172134,
+   191784
+  ],
+  "players": [
+   "LoveSosa",
+   "Frostburnt"
+  ],
+  "resultRecorded": "2026-11-22T02:43:26.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/LoveSosa_v_Frostburnt_on_Mirrored_Mire_LE_g3782.json": {
+  "fetchedWith": "guest",
+  "gameId": 3782,
+  "map": "Mirrored Mire LE",
+  "mmrChange": -26,
+  "playerIds": [
+   172134,
+   191784
+  ],
+  "players": [
+   "LoveSosa",
+   "Frostburnt"
+  ],
+  "resultRecorded": "2026-11-20T17:58:42.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/LoveSosa_v_Haffey_on_Icecold_LE_g3786.json": {
+  "fetchedWith": "guest",
+  "gameId": 3786,
+  "map": "Icecold LE",
+  "mmrChange": -8,
+  "playerIds": [
+   172134,
+   68135
+  ],
+  "players": [
+   "LoveSosa",
+   "Haffey"
+  ],
+  "resultRecorded": "2026-11-20T18:55:56.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/LoveSosa_v_Haffey_on_Silent_Fjord_g3847.json": {
+  "fetchedWith": "guest",
+  "gameId": 3847,
+  "map": "Silent Fjord",
+  "mmrChange": -6,
+  "playerIds": [
+   172134,
+   68135
+  ],
+  "players": [
+   "LoveSosa",
+   "Haffey"
+  ],
+  "resultRecorded": "2026-11-22T20:52:36.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/LoveSosa_v_Shadow_Ruler_on_Icecold_LE_g4155.json": {
+  "fetchedWith": "guest",
+  "gameId": 4155,
+  "map": "Icecold LE",
+  "mmrChange": -2,
+  "playerIds": [
+   172134,
+   189990
+  ],
+  "players": [
+   "LoveSosa",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-06T08:11:17.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/LoveSosa_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4064.json": {
+  "fetchedWith": "guest",
+  "gameId": 4064,
+  "map": "Mirrored Mire LE",
+  "mmrChange": -2,
+  "playerIds": [
+   172134,
+   189990
+  ],
+  "players": [
+   "LoveSosa",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-02T19:56:07.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/LoveSosa_v_Shadow_Ruler_on_Ravaged_g4471.json": {
+  "fetchedWith": "guest",
+  "gameId": 4471,
+  "map": "Ravaged",
+  "mmrChange": 8,
+  "playerIds": [
+   172134,
+   189990
+  ],
+  "players": [
+   "LoveSosa",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-17T17:44:24.000Z",
+  "seasonId": 3,
+  "winner": "Shadow_Ruler"
+ },
+ "season 3/LoveSosa_v_giorgichad_on_Silent_Fjord_g4566.json": {
+  "fetchedWith": "guest",
+  "gameId": 4566,
+  "map": "Silent Fjord",
+  "mmrChange": -6,
+  "playerIds": [
+   172134,
+   183326
+  ],
+  "players": [
+   "LoveSosa",
+   "giorgichad"
+  ],
+  "resultRecorded": "2026-12-20T09:04:28.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/LoveSosa_v_itzJ_on_Cursed_Temple_g3754.json": {
+  "fetchedWith": "guest",
+  "gameId": 3754,
+  "map": "Cursed Temple",
+  "mmrChange": -60,
+  "playerIds": [
+   172134,
+   170059
+  ],
+  "players": [
+   "LoveSosa",
+   "itzJ"
+  ],
+  "resultRecorded": "2026-11-19T23:31:08.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/LucrativeGalbani_v_crayon_on_Mirrored_Mire_LE_g3803.json": {
+  "fetchedWith": "guest",
+  "gameId": 3803,
+  "map": "Mirrored Mire LE",
+  "mmrChange": -50,
+  "playerIds": [
+   189348,
+   185314
+  ],
+  "players": [
+   "LucrativeGalbani",
+   "crayon"
+  ],
+  "resultRecorded": "2026-11-21T05:22:16.000Z",
+  "seasonId": 3,
+  "winner": "crayon"
+ },
+ "season 3/Nooobmaster69_v_Shadow_Ruler_on_Acadia_g4673.json": {
+  "fetchedWith": "guest",
+  "gameId": 4673,
+  "map": "Acadia",
+  "mmrChange": 3,
+  "playerIds": [
+   191813,
+   189990
+  ],
+  "players": [
+   "Nooobmaster69",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-23T13:55:43.000Z",
+  "seasonId": 3,
+  "winner": "Shadow_Ruler"
+ },
+ "season 3/Object_v_Lagrange_on_Acadia_g4609.json": {
+  "fetchedWith": "guest",
+  "gameId": 4609,
+  "map": "Acadia",
+  "mmrChange": -13,
+  "playerIds": [
+   166010,
+   191860
+  ],
+  "players": [
+   "Object",
+   "Lagrange"
+  ],
+  "resultRecorded": "2026-12-21T02:12:41.000Z",
+  "seasonId": 3,
+  "winner": "Lagrange"
+ },
+ "season 3/Object_v_Lagrange_on_Ravaged_g4610.json": {
+  "fetchedWith": "guest",
+  "gameId": 4610,
+  "map": "Ravaged",
+  "mmrChange": -11,
+  "playerIds": [
+   166010,
+   191860
+  ],
+  "players": [
+   "Object",
+   "Lagrange"
+  ],
+  "resultRecorded": "2026-12-21T02:38:16.000Z",
+  "seasonId": 3,
+  "winner": "Lagrange"
+ },
+ "season 3/Rai97_v_crayon_on_Cursed_Temple_g3768.json": {
+  "fetchedWith": "guest",
+  "gameId": 3768,
+  "map": "Cursed Temple",
+  "mmrChange": -6,
+  "playerIds": [
+   190521,
+   185314
+  ],
+  "players": [
+   "Rai97",
+   "crayon"
+  ],
+  "resultRecorded": "2026-11-20T04:39:04.000Z",
+  "seasonId": 3,
+  "winner": "crayon"
+ },
+ "season 3/SatCitAnanda_v_Shadow_Ruler_on_Ravaged_g4623.json": {
+  "fetchedWith": "guest",
+  "gameId": 4623,
+  "map": "Ravaged",
+  "mmrChange": 4,
+  "playerIds": [
+   25227,
+   189990
+  ],
+  "players": [
+   "SatCitAnanda",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-21T20:25:30.000Z",
+  "seasonId": 3,
+  "winner": "Shadow_Ruler"
+ },
+ "season 3/Shadow_Ruler_v_Antyy2012_on_Mirrored_Mire_LE_g4660.json": {
+  "fetchedWith": "guest",
+  "gameId": 4660,
+  "map": "Mirrored Mire LE",
+  "mmrChange": 3,
+  "playerIds": [
+   189990,
+   192081
+  ],
+  "players": [
+   "Shadow_Ruler",
+   "Antyy2012"
+  ],
+  "resultRecorded": "2026-12-22T20:06:10.000Z",
+  "seasonId": 3,
+  "winner": "Shadow_Ruler"
+ },
+ "season 3/Shadow_Ruler_v_AustriaNoob_on_Xenos_g4527.json": {
+  "fetchedWith": "guest",
+  "gameId": 4527,
+  "map": "Xenos",
+  "mmrChange": 6,
+  "playerIds": [
+   189990,
+   184999
+  ],
+  "players": [
+   "Shadow_Ruler",
+   "AustriaNoob"
+  ],
+  "resultRecorded": "2026-12-19T14:58:29.000Z",
+  "seasonId": 3,
+  "winner": "Shadow_Ruler"
+ },
+ "season 3/Shadow_Ruler_v_Azeroth_on_Mirrored_Mire_LE_g4363.json": {
+  "fetchedWith": "guest",
+  "gameId": 4363,
+  "map": "Mirrored Mire LE",
+  "mmrChange": 3,
+  "playerIds": [
+   189990,
+   192024
+  ],
+  "players": [
+   "Shadow_Ruler",
+   "Azeroth"
+  ],
+  "resultRecorded": "2026-12-13T08:27:45.000Z",
+  "seasonId": 3,
+  "winner": "Shadow_Ruler"
+ },
+ "season 3/Shadow_Ruler_v_BraveHeart_on_Cursed_Temple_g4343.json": {
+  "fetchedWith": "guest",
+  "gameId": 4343,
+  "map": "Cursed Temple",
+  "mmrChange": 1,
+  "playerIds": [
+   189990,
+   187498
+  ],
+  "players": [
+   "Shadow_Ruler",
+   "BraveHeart"
+  ],
+  "resultRecorded": "2026-12-12T15:52:14.000Z",
+  "seasonId": 3,
+  "winner": "Shadow_Ruler"
+ },
+ "season 3/Shadow_Ruler_v_LoveSosa_on_Little_Ohana_g4154.json": {
+  "fetchedWith": "guest",
+  "gameId": 4154,
+  "map": "Little Ohana",
+  "mmrChange": -2,
+  "playerIds": [
+   189990,
+   172134
+  ],
+  "players": [
+   "Shadow_Ruler",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-12-06T07:53:26.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/Shadow_Ruler_v_TheDarkRealm_on_Little_Ohana_g4153.json": {
+  "fetchedWith": "guest",
+  "gameId": 4153,
+  "map": "Little Ohana",
+  "mmrChange": 14,
+  "playerIds": [
+   189990,
+   84008
+  ],
+  "players": [
+   "Shadow_Ruler",
+   "TheDarkRealm"
+  ],
+  "resultRecorded": "2026-12-06T07:38:48.000Z",
+  "seasonId": 3,
+  "winner": "TheDarkRealm"
+ },
+ "season 3/Shadow_Ruler_v_veni_on_Acadia_g4507.json": {
+  "fetchedWith": "guest",
+  "gameId": 4507,
+  "map": "Acadia",
+  "mmrChange": -4,
+  "playerIds": [
+   189990,
+   1666
+  ],
+  "players": [
+   "Shadow_Ruler",
+   "veni"
+  ],
+  "resultRecorded": "2026-12-18T17:47:08.000Z",
+  "seasonId": 3,
+  "winner": "veni"
+ },
+ "season 3/Sort_v_AustriaNoob_on_Acadia_g4529.json": {
+  "fetchedWith": "guest",
+  "gameId": 4529,
+  "map": "Acadia",
+  "mmrChange": -23,
+  "playerIds": [
+   178765,
+   184999
+  ],
+  "players": [
+   "Sort",
+   "AustriaNoob"
+  ],
+  "resultRecorded": "2026-12-19T15:13:34.000Z",
+  "seasonId": 3,
+  "winner": "AustriaNoob"
+ },
+ "season 3/Sort_v_Baks_on_Acadia_g4177.json": {
+  "fetchedWith": "guest",
+  "gameId": 4177,
+  "map": "Acadia",
+  "mmrChange": -33,
+  "playerIds": [
+   178765,
+   172914
+  ],
+  "players": [
+   "Sort",
+   "Baks"
+  ],
+  "resultRecorded": "2026-12-06T20:42:05.000Z",
+  "seasonId": 3,
+  "winner": "Sort"
+ },
+ "season 3/Sort_v_BraveHeart_on_Ravaged_g4420.json": {
+  "fetchedWith": "guest",
+  "gameId": 4420,
+  "map": "Ravaged",
+  "mmrChange": 0,
+  "playerIds": [
+   178765,
+   187498
+  ],
+  "players": [
+   "Sort",
+   "BraveHeart"
+  ],
+  "resultRecorded": "2026-12-15T18:22:14.000Z",
+  "seasonId": 3,
+  "winner": "Sort"
+ },
+ "season 3/Sort_v_Haffey_on_Icecold_LE_g4533.json": {
+  "fetchedWith": "guest",
+  "gameId": 4533,
+  "map": "Icecold LE",
+  "mmrChange": -1,
+  "playerIds": [
+   178765,
+   68135
+  ],
+  "players": [
+   "Sort",
+   "Haffey"
+  ],
+  "resultRecorded": "2026-12-19T17:09:15.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Sort_v_Haffey_on_Ravaged_g4037.json": {
+  "fetchedWith": "guest",
+  "gameId": 4037,
+  "map": "Ravaged",
+  "mmrChange": -3,
+  "playerIds": [
+   178765,
+   68135
+  ],
+  "players": [
+   "Sort",
+   "Haffey"
+  ],
+  "resultRecorded": "2026-12-02T00:21:26.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Sort_v_Haffey_on_Silent_Fjord_g4514.json": {
+  "fetchedWith": "guest",
+  "gameId": 4514,
+  "map": "Silent Fjord",
+  "mmrChange": -2,
+  "playerIds": [
+   178765,
+   68135
+  ],
+  "players": [
+   "Sort",
+   "Haffey"
+  ],
+  "resultRecorded": "2026-12-18T22:09:31.000Z",
+  "seasonId": 3,
+  "winner": "Haffey"
+ },
+ "season 3/Sort_v_Object_on_Acadia_g4603.json": {
+  "fetchedWith": "guest",
+  "gameId": 4603,
+  "map": "Acadia",
+  "mmrChange": 33,
+  "playerIds": [
+   178765,
+   166010
+  ],
+  "players": [
+   "Sort",
+   "Object"
+  ],
+  "resultRecorded": "2026-12-20T22:06:40.000Z",
+  "seasonId": 3,
+  "winner": "Object"
+ },
+ "season 3/Sort_v_Object_on_Ravaged_g4606.json": {
+  "fetchedWith": "guest",
+  "gameId": 4606,
+  "map": "Ravaged",
+  "mmrChange": -8,
+  "playerIds": [
+   178765,
+   166010
+  ],
+  "players": [
+   "Sort",
+   "Object"
+  ],
+  "resultRecorded": "2026-12-21T00:02:11.000Z",
+  "seasonId": 3,
+  "winner": "Sort"
+ },
+ "season 3/Sort_v_Shadow_Ruler_on_Xenos_g4659.json": {
+  "fetchedWith": "guest",
+  "gameId": 4659,
+  "map": "Xenos",
+  "mmrChange": -2,
+  "playerIds": [
+   178765,
+   189990
+  ],
+  "players": [
+   "Sort",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-22T19:55:28.000Z",
+  "seasonId": 3,
+  "winner": "Sort"
+ },
+ "season 3/Sort_v_icomefromsc_on_Icecold_LE_g4232.json": {
+  "fetchedWith": "guest",
+  "gameId": 4232,
+  "map": "Icecold LE",
+  "mmrChange": -10,
+  "playerIds": [
+   178765,
+   180467
+  ],
+  "players": [
+   "Sort",
+   "icomefromsc"
+  ],
+  "resultRecorded": "2026-12-08T22:08:23.000Z",
+  "seasonId": 3,
+  "winner": "Sort"
+ },
+ "season 3/Sort_v_icomefromsc_on_Xenos_g4231.json": {
+  "fetchedWith": "guest",
+  "gameId": 4231,
+  "map": "Xenos",
+  "mmrChange": -12,
+  "playerIds": [
+   178765,
+   180467
+  ],
+  "players": [
+   "Sort",
+   "icomefromsc"
+  ],
+  "resultRecorded": "2026-12-08T21:51:15.000Z",
+  "seasonId": 3,
+  "winner": "Sort"
+ },
+ "season 3/SteveBallmer_v_BraveHeart_on_Icecold_LE_g4353.json": {
+  "fetchedWith": "guest",
+  "gameId": 4353,
+  "map": "Icecold LE",
+  "mmrChange": 7,
+  "playerIds": [
+   191953,
+   187498
+  ],
+  "players": [
+   "SteveBallmer",
+   "BraveHeart"
+  ],
+  "resultRecorded": "2026-12-12T19:20:38.000Z",
+  "seasonId": 3,
+  "winner": "SteveBallmer"
+ },
+ "season 3/SteveBallmer_v_BraveHeart_on_Mirrored_Mire_LE_g4203.json": {
+  "fetchedWith": "guest",
+  "gameId": 4203,
+  "map": "Mirrored Mire LE",
+  "mmrChange": 12,
+  "playerIds": [
+   191953,
+   187498
+  ],
+  "players": [
+   "SteveBallmer",
+   "BraveHeart"
+  ],
+  "resultRecorded": "2026-12-07T19:00:49.000Z",
+  "seasonId": 3,
+  "winner": "SteveBallmer"
+ },
+ "season 3/SteveBallmer_v_COl_on_Icecold_LE_g4264.json": {
+  "fetchedWith": "guest",
+  "gameId": 4264,
+  "map": "Icecold LE",
+  "mmrChange": -6,
+  "playerIds": [
+   191953,
+   191968
+  ],
+  "players": [
+   "SteveBallmer",
+   "COl"
+  ],
+  "resultRecorded": "2026-12-10T00:04:06.000Z",
+  "seasonId": 3,
+  "winner": "SteveBallmer"
+ },
+ "season 3/SteveBallmer_v_EpicPlants_on_Xenos_g4094.json": {
+  "fetchedWith": "guest",
+  "gameId": 4094,
+  "map": "Xenos",
+  "mmrChange": 83,
+  "playerIds": [
+   191953,
+   191904
+  ],
+  "players": [
+   "SteveBallmer",
+   "EpicPlants"
+  ],
+  "resultRecorded": "2026-12-03T22:33:08.000Z",
+  "seasonId": 3,
+  "winner": "SteveBallmer"
+ },
+ "season 3/TheDarkRealm_v_Shadow_Ruler_on_Icecold_LE_g3895.json": {
+  "fetchedWith": "guest",
+  "gameId": 3895,
+  "map": "Icecold LE",
+  "mmrChange": 8,
+  "playerIds": [
+   84008,
+   189990
+  ],
+  "players": [
+   "TheDarkRealm",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-11-25T13:40:51.000Z",
+  "seasonId": 3,
+  "winner": "TheDarkRealm"
+ },
+ "season 3/TheDarkRealm_v_Shadow_Ruler_on_Little_Ohana_g3896.json": {
+  "fetchedWith": "guest",
+  "gameId": 3896,
+  "map": "Little Ohana",
+  "mmrChange": 7,
+  "playerIds": [
+   84008,
+   189990
+  ],
+  "players": [
+   "TheDarkRealm",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-11-25T13:51:32.000Z",
+  "seasonId": 3,
+  "winner": "TheDarkRealm"
+ },
+ "season 3/TheDarkRealm_v_Shadow_Ruler_on_Silent_Fjord_g3891.json": {
+  "fetchedWith": "guest",
+  "gameId": 3891,
+  "map": "Silent Fjord",
+  "mmrChange": 9,
+  "playerIds": [
+   84008,
+   189990
+  ],
+  "players": [
+   "TheDarkRealm",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-11-25T09:06:34.000Z",
+  "seasonId": 3,
+  "winner": "TheDarkRealm"
+ },
+ "season 3/TheWorker_v_LoveSosa_on_Mirrored_Mire_LE_g4136.json": {
+  "fetchedWith": "guest",
+  "gameId": 4136,
+  "map": "Mirrored Mire LE",
+  "mmrChange": -36,
+  "playerIds": [
+   83747,
+   172134
+  ],
+  "players": [
+   "TheWorker",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-12-05T20:36:11.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/azax_v_Shadow_Ruler_on_Mirrored_Mire_LE_g4042.json": {
+  "fetchedWith": "guest",
+  "gameId": 4042,
+  "map": "Mirrored Mire LE",
+  "mmrChange": 8,
+  "playerIds": [
+   191958,
+   189990
+  ],
+  "players": [
+   "azax",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-02T09:09:23.000Z",
+  "seasonId": 3,
+  "winner": "Shadow_Ruler"
+ },
+ "season 3/bijoo_v_DinoDieno_on_Icecold_LE_g3844.json": {
+  "fetchedWith": "account login",
+  "gameId": 3844,
+  "map": "Icecold LE",
+  "mmrChange": -37,
+  "playerIds": [
+   56743,
+   187714
+  ],
+  "players": [
+   "bijoo",
+   "DinoDieno"
+  ],
+  "resultRecorded": "2026-11-22T20:30:07.000Z",
+  "seasonId": 3,
+  "winner": "bijoo"
+ },
+ "season 3/bijoo_v_Frostburnt_on_Icecold_LE_g3825.json": {
+  "fetchedWith": "account login",
+  "gameId": 3825,
+  "map": "Icecold LE",
+  "mmrChange": 12,
+  "playerIds": [
+   56743,
+   191784
+  ],
+  "players": [
+   "bijoo",
+   "Frostburnt"
+  ],
+  "resultRecorded": "2026-11-22T02:26:52.000Z",
+  "seasonId": 3,
+  "winner": "Frostburnt"
+ },
+ "season 3/bijoo_v_MKP_on_Silent_Fjord_g3909.json": {
+  "fetchedWith": "account login",
+  "gameId": 3909,
+  "map": "Silent Fjord",
+  "mmrChange": 161,
+  "playerIds": [
+   56743,
+   13312
+  ],
+  "players": [
+   "bijoo",
+   "MKP"
+  ],
+  "resultRecorded": "2026-11-25T22:39:11.000Z",
+  "seasonId": 3,
+  "winner": "MKP"
+ },
+ "season 3/bijoo_v_Sort_on_Mirrored_Mire_LE_g4358.json": {
+  "fetchedWith": "guest",
+  "gameId": 4358,
+  "map": "Mirrored Mire LE",
+  "mmrChange": -2,
+  "playerIds": [
+   56743,
+   178765
+  ],
+  "players": [
+   "bijoo",
+   "Sort"
+  ],
+  "resultRecorded": "2026-12-13T00:06:51.000Z",
+  "seasonId": 3,
+  "winner": "Sort"
+ },
+ "season 3/crayon_v_BRUH1000_on_Ravaged_g3795.json": {
+  "fetchedWith": "guest",
+  "gameId": 3795,
+  "map": "Ravaged",
+  "mmrChange": 9,
+  "playerIds": [
+   185314,
+   191872
+  ],
+  "players": [
+   "crayon",
+   "BRUH1000"
+  ],
+  "resultRecorded": "2026-11-21T03:44:50.000Z",
+  "seasonId": 3,
+  "winner": "crayon"
+ },
+ "season 3/frodo_baggins_v_tzonny97_on_Ravaged_g3788.json": {
+  "fetchedWith": "account login",
+  "gameId": 3788,
+  "map": "Ravaged",
+  "mmrChange": 20,
+  "playerIds": [
+   191757,
+   189435
+  ],
+  "players": [
+   "frodo_baggins",
+   "tzonny97"
+  ],
+  "resultRecorded": "2026-11-20T22:26:31.000Z",
+  "seasonId": 3,
+  "winner": "tzonny97"
+ },
+ "season 3/icomefromsc_v_EpicPlants_on_Icecold_LE_g4038.json": {
+  "fetchedWith": "guest",
+  "gameId": 4038,
+  "map": "Icecold LE",
+  "mmrChange": -31,
+  "playerIds": [
+   180467,
+   191904
+  ],
+  "players": [
+   "icomefromsc",
+   "EpicPlants"
+  ],
+  "resultRecorded": "2026-12-02T01:03:37.000Z",
+  "seasonId": 3,
+  "winner": "EpicPlants"
+ },
+ "season 3/icomefromsc_v_LoveSosa_on_Icecold_LE_g4035.json": {
+  "fetchedWith": "guest",
+  "gameId": 4035,
+  "map": "Icecold LE",
+  "mmrChange": -16,
+  "playerIds": [
+   180467,
+   172134
+  ],
+  "players": [
+   "icomefromsc",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-12-01T23:08:49.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/itzJ_v_LoveSosa_on_Little_Ohana_g3755.json": {
+  "fetchedWith": "guest",
+  "gameId": 3755,
+  "map": "Little Ohana",
+  "mmrChange": -40,
+  "playerIds": [
+   170059,
+   172134
+  ],
+  "players": [
+   "itzJ",
+   "LoveSosa"
+  ],
+  "resultRecorded": "2026-11-20T00:05:39.000Z",
+  "seasonId": 3,
+  "winner": "LoveSosa"
+ },
+ "season 3/itzJ_v_icomefromsc_on_Mirrored_Mire_LE_g4036.json": {
+  "fetchedWith": "guest",
+  "gameId": 4036,
+  "map": "Mirrored Mire LE",
+  "mmrChange": -21,
+  "playerIds": [
+   170059,
+   180467
+  ],
+  "players": [
+   "itzJ",
+   "icomefromsc"
+  ],
+  "resultRecorded": "2026-12-01T23:36:12.000Z",
+  "seasonId": 3,
+  "winner": "itzJ"
+ },
+ "season 3/tzonny97_v_frodo_baggins_on_Cursed_Temple_g3775.json": {
+  "fetchedWith": "guest",
+  "gameId": 3775,
+  "map": "Cursed Temple",
+  "mmrChange": 38,
+  "playerIds": [
+   189435,
+   191757
+  ],
+  "players": [
+   "tzonny97",
+   "frodo_baggins"
+  ],
+  "resultRecorded": "2026-11-20T15:42:58.000Z",
+  "seasonId": 3,
+  "winner": "tzonny97"
+ },
+ "season 3/veni_v_Shadow_Ruler_on_Cursed_Temple_g4443.json": {
+  "fetchedWith": "guest",
+  "gameId": 4443,
+  "map": "Cursed Temple",
+  "mmrChange": -4,
+  "playerIds": [
+   1666,
+   189990
+  ],
+  "players": [
+   "veni",
+   "Shadow_Ruler"
+  ],
+  "resultRecorded": "2026-12-16T14:59:22.000Z",
+  "seasonId": 3,
+  "winner": "veni"
+ },
+ "season 3/veni_v_icomefromsc_on_Cursed_Temple_g4360.json": {
+  "fetchedWith": "guest",
+  "gameId": 4360,
+  "map": "Cursed Temple",
+  "mmrChange": -21,
+  "playerIds": [
+   1666,
+   180467
+  ],
+  "players": [
+   "veni",
+   "icomefromsc"
+  ],
+  "resultRecorded": "2026-12-13T01:08:24.000Z",
+  "seasonId": 3,
+  "winner": "veni"
+ }
+}
