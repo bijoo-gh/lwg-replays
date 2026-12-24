@@ -57,6 +57,23 @@ class ActivityTimeline {
 
     clear() { this._setSelection(null, true); }
 
+    /** New data (index refreshed in the background): keep the selected months. */
+    setReplays(replays) {
+        let keep = null;
+        if (this.selection) {
+            keep = [this.months[Math.min(this.selection.a, this.selection.b)].ym,
+                    this.months[Math.max(this.selection.a, this.selection.b)].ym];
+        }
+        this.months = this._aggregate(replays);
+        this.selection = null;
+        if (keep) {
+            const a = this.months.findIndex(m => m.ym === keep[0]);
+            const b = this.months.findIndex(m => m.ym === keep[1]);
+            if (a !== -1 && b !== -1) this.selection = { a, b };
+        }
+        this._render();
+    }
+
     /** Select an inclusive 'YYYY-MM' range programmatically (clamped). */
     setRange(ymA, ymB) {
         const idx = ym => this.months.findIndex(m => m.ym === ym);

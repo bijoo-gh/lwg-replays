@@ -268,8 +268,7 @@ a { color: var(--accent-ink); }
 .dataTables_wrapper .dataTables_paginate { color: var(--text-secondary); font-size: 13px; }
 .dataTables_wrapper .dataTables_length { margin: 8px 0; }
 .dataTables_wrapper select,
-.dataTables_wrapper input[type="search"],
-.dtsp-searchPane input.dtsp-search {
+.dataTables_wrapper input[type="search"] {
     background: var(--surface-1);
     color: var(--text-primary);
     border: 1px solid var(--baseline);
@@ -318,90 +317,137 @@ th.col-size { text-align: right; }
 td.col-duration { white-space: nowrap; font-variant-numeric: tabular-nums; text-align: right; }
 th.col-duration { text-align: right; }
 
-/* ---------- SearchPanes restyle ----------
-   The vendor stylesheet qualifies selectors with elements
-   (div.dtsp-searchPane div.dataTables_wrapper …), so overrides must match
-   or exceed that specificity — plain .class chains silently lose. */
-div.dtsp-panesContainer { margin: 0 0 12px; }
-div.dtsp-searchPanes { margin-top: 4px; gap: 10px; }
-div.dtsp-title { color: var(--text-secondary); }
-div.dtsp-titleRow { padding: 4px 0; background: transparent !important; border: 0; }
-div.dtsp-titleRow button.dtsp-clearAll,
-div.dtsp-titleRow button.dtsp-collapseAll,
-div.dtsp-titleRow button.dtsp-showAll {
-    color: var(--accent-ink) !important;
-    background: transparent !important;
-    border: 0;
-    cursor: pointer;
-    opacity: 1;
+/* ---------- filter panes (our own; replaced DataTables SearchPanes) ---------- */
+.facet-panel { margin: 0 0 12px; }
+.fp-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 4px 0 8px;
+    color: var(--text-secondary);
+    font-size: 14px;
 }
-div.dtsp-searchPane {
-    min-width: 180px !important;
+.fp-title { font-weight: 600; }
+.fp-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.fp-action {
+    background: transparent;
+    border: 0;
+    padding: 2px 4px;
+    font: inherit;
+    color: var(--accent-ink);
+    cursor: pointer;
+}
+.fp-action:hover { text-decoration: underline; }
+.fp-panes {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+}
+.fp-pane {
+    min-width: 0;
     background: var(--surface-1);
-    border: 1px solid var(--border) !important;
+    border: 1px solid var(--border);
     border-radius: 10px;
     overflow: hidden;
 }
-div.dtsp-searchPane div.dataTables_wrapper,
-div.dtsp-searchPane div.dataTables_scrollBody,
-/* the vendor paints this one white with !important at (0,3,3) — match it */
-div.dtsp-searchPane div.dataTables_wrapper div.dataTables_scrollBody,
-div.dtsp-searchPane table.dataTable {
-    background: var(--surface-1) !important;
-    border: 0 !important;
-}
-div.dtsp-searchPane table.dataTable tbody tr,
-div.dtsp-searchPane table.dataTable tbody td {
-    background: transparent !important;
-    color: var(--text-secondary) !important;
-    font-size: 13px;
+.fp-pane.has-selection { border-color: var(--accent); }
+.fp-pane-head { display: flex; align-items: center; border-bottom: 1px solid var(--gridline); }
+.fp-pane-toggle {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    background: transparent;
     border: 0;
+    padding: 8px 10px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-align: left;
+    cursor: pointer;
 }
-div.dtsp-searchPane table.dataTable tbody td { padding: 6px 10px; }
-div.dtsp-searchPane table.dataTable tbody tr:hover,
-div.dtsp-searchPane table.dataTable tbody tr:hover td {
-    background: var(--surface-2) !important;
+.fp-pane-toggle::before {
+    content: '';
+    width: 0; height: 0;
+    margin-right: 6px;
+    border: 4px solid transparent;
+    border-top-color: var(--text-muted);
+    transform: translateY(2px);
 }
-div.dtsp-searchPane table.dataTable tbody tr.selected,
-div.dtsp-searchPane table.dataTable tbody tr.selected td,
-div.dtsp-searchPane table.dataTable tbody > tr.selected > * {
-    background: var(--accent-wash) !important;
-    color: var(--accent-ink) !important;
-    box-shadow: none !important;
-}
-div.dtsp-searchPane span.dtsp-pill,
-div.dtsp-searchPane div.dtsp-nameCont span.dtsp-pill {
-    background: var(--surface-2) !important;
-    color: var(--text-secondary) !important;
-    border: 0 !important;
-    border-radius: 999px;
-}
-div.dtsp-searchPane div.dtsp-topRow {
-    background: transparent !important;
-    border: 0 !important;
-    border-bottom: 1px solid var(--gridline) !important;
-    border-radius: 0;
-}
-div.dtsp-searchPane input.dtsp-search,
-div.dtsp-searchPane div.dtsp-topRow input {
-    border: 0 !important;
-    background: transparent !important;
-    color: var(--text-primary) !important;
-}
-div.dtsp-searchPane input.dtsp-search::placeholder { color: var(--text-muted); }
-div.dtsp-searchPane button {
-    background: transparent !important;
+.fp-pane.collapsed .fp-pane-toggle::before { border-top-color: transparent; border-left-color: var(--text-muted); transform: translate(2px, 0); }
+.fp-pane-sel { color: var(--accent-ink); font-weight: 600; }
+.fp-pane-clear {
+    background: transparent;
+    border: 0;
+    padding: 4px 10px;
+    font-size: 16px;
+    line-height: 1;
     color: var(--text-muted);
+    cursor: pointer;
 }
-/* the vendor search/collapse icons are dark PNGs — invert them in dark mode */
-@media (prefers-color-scheme: dark) {
-    div.dtsp-searchPane button.dtsp-searchIcon span,
-    div.dtsp-searchPane button.dtsp-paneButton span,
-    div.dtsp-searchPanes button span,
-    div.dtsp-titleRow button span {
-        filter: invert(0.7);
-    }
+.fp-pane-clear:hover { color: var(--accent-ink); }
+.fp-pane-clear[hidden] { display: none; }
+.fp-pane-search {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-bottom: 1px solid var(--gridline);
+    background: transparent;
+    color: var(--text-primary);
+    padding: 6px 10px;
+    font: inherit;
+    font-size: 13px;
 }
+.fp-pane-search::placeholder { color: var(--text-muted); }
+.fp-pane-search:focus { outline: 2px solid var(--accent-wash); outline-offset: -2px; }
+.fp-list {
+    list-style: none;
+    margin: 0;
+    padding: 2px 0;
+    max-height: 232px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+.fp-list li[hidden] { display: none; }
+.fp-pane.collapsed .fp-pane-search,
+.fp-pane.collapsed .fp-list { display: none; }
+.fp-pane.collapsed .fp-pane-head { border-bottom: 0; }
+.fp-opt {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    background: transparent;
+    border: 0;
+    padding: 6px 10px;
+    font: inherit;
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-align: left;
+    cursor: pointer;
+}
+.fp-opt:hover { background: var(--surface-2); }
+.fp-opt:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.fp-opt.selected { background: var(--accent-wash); color: var(--accent-ink); }
+.fp-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fp-label.tournament-badge { flex-shrink: 1; }
+.fp-count {
+    flex-shrink: 0;
+    background: var(--surface-2);
+    color: var(--text-secondary);
+    border-radius: 999px;
+    padding: 0 8px;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+}
+.fp-opt.selected .fp-count { background: transparent; color: var(--accent-ink); }
+
+/* table top row: page length on the left, search on the right */
+.dt-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.lwg-search { color: var(--text-secondary); font-size: 13px; }
 
 /* ---------- modal ---------- */
 .modal-overlay {
@@ -412,6 +458,7 @@ div.dtsp-searchPane button {
     z-index: 50;
 }
 .modal-overlay.hidden { display: none; }
+#loader-outdated.hidden { display: none; }
 .modal-box {
     position: relative;
     margin: 100px auto;
@@ -453,10 +500,15 @@ div.dtsp-searchPane button {
 /* ---------- responsive ---------- */
 .table-scroll { overflow-x: auto; }
 @media (max-width: 1100px) {
-    .dtsp-searchPanes { flex-wrap: wrap; }
+    .fp-panes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+    .fp-panes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
     .stats-row { grid-template-columns: repeat(2, 1fr); }
+    .fp-panes { grid-template-columns: 1fr; }
+    .fp-head { flex-wrap: wrap; }
     body { font-size: 14px; }
     .card { padding: 12px; }
     table.dataTable thead th,

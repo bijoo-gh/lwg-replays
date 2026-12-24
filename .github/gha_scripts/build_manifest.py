@@ -44,7 +44,11 @@ def main() -> None:
             files = {e['Path']: e for e in json.load(f)}
         archived = 0
         for path, entry in previous.get(prefix, {}).items():
-            if path not in files and (replays_root / prefix / path).exists():
+            on_disk = replays_root / prefix / path
+            # replays are stored gzipped (X.json -> X.json.gz; see gz_store.py)
+            stored = (on_disk.exists()
+                      or on_disk.with_name(on_disk.name + '.gz').exists())
+            if path not in files and stored:
                 entry['archived'] = True
                 files[path] = entry
                 archived += 1

@@ -1,3 +1,4 @@
+import gzip
 import json
 import re
 from pathlib import Path
@@ -144,6 +145,89 @@ def test_unusable_game_played_falls_back(value):
 ])
 def test_duration_from_ticks(ticks, seconds):
     assert ReplayIndexer._duration_seconds({'ticksCounter': ticks}) == seconds
+
+
+# --- gzip storage ------------------------------------------------------------
+
+def write_gz_replay(path, **overrides):
+    """Store a replay the way the archive does: path is X.json.gz."""
+    plain = path.with_name(path.name[:-len('.gz')])
+    write_replay(plain, **overrides)
+    raw = plain.read_bytes()
+    plain.unlink()
+    path.write_bytes(gzip.compress(raw, 9, mtime=0))
+    return raw
+
+
+def test_gzipped_replay_is_indexed(tmp_path):
+    replay_dir = tmp_path / 'replays'
+    raw = write_gz_replay(replay_dir / 'sub' / 'game.json.gz', map='Gz Map')
+
+    output_file = tmp_path / 'index.json'
+    count = ReplayIndexer(str(replay_dir), str(output_file)).create_index()
+
+    assert count == 1
+    entry = json.loads(output_file.read_text())['replays'][0]
+    assert entry['map'] == 'Gz Map'
+    assert entry['url'] == 'sub/game.json.gz'       # what the site fetches
+    assert entry['filename'] == 'game.json'         # what users download
+    assert entry['file_size'] == len(raw)           # uncompressed bytes
+    assert entry['stored_size'] == (replay_dir / 'sub' / 'game.json.gz').stat().st_size
+
+
+def test_gzipped_replay_uses_manifest_entry_of_its_json_path(tmp_path):
+    # Manifest Paths stay the Drive/Discord names (X.json); storage adds .gz
+    replay_dir = tmp_path / 'replays'
+    write_gz_replay(replay_dir / 'prefix' / 'game.json.gz')
+    manifest = {'sources': [{'remote': 'test:', 'prefix': 'prefix',
+                             'files': [{'Path': 'game.json',
+                                        'ModTime': '2026-05-27T16:25:00.000Z',
+                                        'Size': 12345}]}]}
+    (replay_dir / '.sync-manifest.json').write_text(json.dumps(manifest))
+
+    output_file = tmp_path / 'index.json'
+    ReplayIndexer(str(replay_dir), str(output_file)).create_index()
+
+    entry = json.loads(output_file.read_text())['replays'][0]
+    assert entry['file_date'] == '2026-05-27T16:25:00.000Z'
+    assert entry['file_size'] == 12345
+
+
+def test_gz_wins_over_a_plain_copy_of_the_same_replay(tmp_path):
+    replay_dir = tmp_path / 'replays'
+    write_gz_replay(replay_dir / 'game.json.gz')
+    write_replay(replay_dir / 'game.json')
+
+    output_file = tmp_path / 'index.json'
+    count = ReplayIndexer(str(replay_dir), str(output_file)).create_index()
+
+    assert count == 1
+    assert json.loads(output_file.read_text())['replays'][0]['url'] == 'game.json.gz'
+
+
+def test_corrupt_gz_is_skipped_and_counted(tmp_path):
+    replay_dir = tmp_path / 'replays'
+    write_replay(replay_dir / 'good.json')
+    (replay_dir / 'bad.json.gz').write_bytes(b'\x1f\x8bnot really gzip')
+
+    output_file = tmp_path / 'index.json'
+    count = ReplayIndexer(str(replay_dir), str(output_file)).create_index()
+
+    assert count == 1
+    assert json.loads(output_file.read_text())['collection_info']['skipped_files'] == 1
+
+
+def test_collection_reports_stored_size(tmp_path):
+    replay_dir = tmp_path / 'replays'
+    write_gz_replay(replay_dir / 'a.json.gz')
+    write_replay(replay_dir / 'b.json')
+
+    output_file = tmp_path / 'index.json'
+    ReplayIndexer(str(replay_dir), str(output_file)).create_index()
+
+    index = json.loads(output_file.read_text())
+    assert index['collection_info']['stored_size'] == sum(
+        r['stored_size'] for r in index['replays'])
 
 
 def test_index_is_deterministic(tmp_path):

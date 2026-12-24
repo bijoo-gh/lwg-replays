@@ -7,22 +7,24 @@
     <meta name="description" content="Little War Game replay archive — browse, filter and download tournament and ladder replays.">
     <meta name="color-scheme" content="light dark">
 
-    <!-- DataTables CSS -->
+    <!-- DataTables CSS (the table only; the filter panes are our own) -->
     <link href="https://cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css" rel="stylesheet">
-    <link href="https://cdn.datatables.net/searchpanes/2.2.0/css/searchPanes.dataTables.min.css" rel="stylesheet">
-    <link href="https://cdn.datatables.net/select/1.7.0/css/select.dataTables.min.css" rel="stylesheet">
     <link href="https://cdn.datatables.net/responsive/2.5.0/css/responsive.dataTables.min.css" rel="stylesheet">
 
     <!-- Site CSS (loads after DataTables so the token theme wins) -->
     <link href="css/styles.css" rel="stylesheet">
 
-    <!-- Required JS -->
-    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
-    <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
-    <script src="https://cdn.datatables.net/searchpanes/2.2.0/js/dataTables.searchPanes.min.js"></script>
-    <script src="https://cdn.datatables.net/select/1.7.0/js/dataTables.select.min.js"></script>
-    <script src="https://cdn.datatables.net/responsive/2.5.0/js/dataTables.responsive.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <!-- Scripts are deferred: the page shell paints while they download, and
+         they still run in this order before DOMContentLoaded. -->
+    <link rel="preconnect" href="https://cdn.datatables.net" crossorigin>
+    <script defer src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script defer src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+    <script defer src="https://cdn.datatables.net/responsive/2.5.0/js/dataTables.responsive.min.js"></script>
+    <script defer src="js/facets.js"></script>
+    <script defer src="js/store.js"></script>
+    <script defer src="js/facetPanel.js"></script>
+    <script defer src="js/timeline.js"></script>
+    <script defer src="js/replayBrowser.js"></script>
 </head>
 <body>
     <header class="site-header">
@@ -95,6 +97,7 @@
                     Download filtered replays
                 </button>
             </div>
+            <div id="facet-panel" class="facet-panel" aria-label="Filters"></div>
             <div class="table-scroll">
                 <table id="replays-table" class="w-full">
                     <thead>
@@ -144,6 +147,11 @@
     <div id="loader-modal" class="modal-overlay hidden">
         <div class="modal-box">
             <h3>One-click watching needs a small add-on</h3>
+            <p id="loader-outdated" class="hidden">
+                <strong>Update needed:</strong> you have LWG Replay Loader
+                <span id="loader-installed-version"></span>. The archive now stores
+                replays compressed, which needs version 0.2.0 or newer.
+            </p>
             <p>
                 The game can load a replay from a link, but only with the
                 <strong>LWG Replay Loader</strong> extension installed. It fetches the
@@ -166,8 +174,6 @@
         </div>
     </div>
 
-    <script src="js/timeline.js"></script>
-    <script src="js/replayBrowser.js"></script>
     <script>
         let browser;
         document.addEventListener('DOMContentLoaded', () => {

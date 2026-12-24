@@ -3,7 +3,7 @@
 A small browser extension that lets a link open a Little War Game replay
 directly in the game:
 
-    https://littlewargame.com/play/#replay=<url-to-replay.json>
+    https://littlewargame.com/play/#replay=<url-to-replay.json or .json.gz>
 
 With it installed, every replay on <https://bijoo-gh.github.io/lwg-replays/>
 is one click to watch instead of download-then-load-external.
@@ -27,6 +27,11 @@ yourself, then lets the game's own code take over. Consequences worth knowing:
   (the game's replay list is already near its storage quota).
 - No page reload, so a logged-in session stays logged in.
 - If playback is already running, or the hash is absent, it does nothing.
+
+Since 0.2.0 it also accepts gzipped replays (`.json.gz`, how the archive
+stores them): it checks the gzip magic bytes and unpacks with the browser's
+`DecompressionStream`. Older versions cannot, and the archive site only offers
+one-click watching to 0.2.0+.
 
 It only reads the replay: `fetch(url, {credentials: 'omit'})` from the game's
 own origin, so it can only load files a host publishes with permissive CORS

@@ -1,5 +1,7 @@
+import gzip
 import json
 import re
+import zlib
 from pathlib import Path
 from datetime import datetime, timezone
 from typing import Dict, Optional
@@ -58,17 +60,17 @@ class ReplayIndexer:
                 'total_replays': 0,
                 'total_size': 0,
                 'skipped_files': 0,
+                'stored_size': 0,
             },
             'replays': []
         }
 
         output_filename = self.output_file.name
-        for filepath in sorted(self.input_dir.rglob('*.json')):
-            if filepath.name == output_filename or filepath.name.startswith('.'):
-                continue
+        for filepath in self._replay_files(output_filename):
             try:
                 index['replays'].append(self._process_replay_file(filepath))
-            except (json.JSONDecodeError, OSError, UnicodeDecodeError) as e:
+            except (json.JSONDecodeError, OSError, UnicodeDecodeError,
+                    EOFError, zlib.error) as e:
                 index['collection_info']['skipped_files'] += 1
                 print(f"Skipping unreadable replay {filepath}: {e}")
 
@@ -78,6 +80,8 @@ class ReplayIndexer:
         index['collection_info']['total_replays'] = len(index['replays'])
         index['collection_info']['total_size'] = sum(
             r['file_size'] for r in index['replays'])
+        index['collection_info']['stored_size'] = sum(
+            r['stored_size'] for r in index['replays'])
 
         self._save_index(index)
         return len(index['replays'])
@@ -213,21 +217,56 @@ class ReplayIndexer:
         m = pattern.search(text)
         return m.group(1) if m else None
 
+    GZ_SUFFIX = '.gz'
+
+    def _replay_files(self, output_filename: str):
+        """Replay files under input_dir: X.json or X.json.gz (gzip at rest).
+
+        If both forms of the same replay exist, only the .gz is indexed.
+        Hidden files (manifest, context files) and the index itself are skipped.
+        """
+        found = {}
+        for pattern in ('*.json', '*.json.gz'):
+            for filepath in self.input_dir.rglob(pattern):
+                logical = self._logical_name(filepath.name)
+                if logical == output_filename or filepath.name.startswith('.'):
+                    continue
+                key = filepath.parent / logical
+                if key in found and found[key].name.endswith(self.GZ_SUFFIX):
+                    continue
+                found[key] = filepath
+        return [found[k] for k in sorted(found)]
+
+    @classmethod
+    def _logical_name(cls, name: str) -> str:
+        """The plain .json name a stored file is known by (X.json.gz -> X.json)."""
+        return name[:-len(cls.GZ_SUFFIX)] if name.endswith(cls.GZ_SUFFIX) else name
+
+    @staticmethod
+    def _read_replay_bytes(filepath: Path) -> bytes:
+        """File contents, gunzipped if the file starts with the gzip magic."""
+        raw = filepath.read_bytes()
+        if raw[:2] == b'\x1f\x8b':
+            return gzip.decompress(raw)
+        return raw
+
     def _process_replay_file(self, filepath: Path) -> Dict:
         """Process a single replay file"""
         rel_path = filepath.relative_to(self.input_dir)
-        remote = self.manifest.get(rel_path.as_posix())
+        # Manifest Paths are the source's names (X.json); storage may add .gz
+        logical_path = rel_path.with_name(self._logical_name(rel_path.name))
+        remote = self.manifest.get(logical_path.as_posix())
 
+        data = self._read_replay_bytes(filepath)
+        file_stat = filepath.stat()
         if remote:
             file_date = remote['ModTime']
             file_size = remote['Size']
         else:
-            file_stat = filepath.stat()
             file_date = datetime.fromtimestamp(file_stat.st_mtime).isoformat()
-            file_size = file_stat.st_size
+            file_size = len(data)
 
-        with open(filepath, 'r', encoding='utf-8') as f:
-            replay_data = json.load(f)
+        replay_data = json.loads(data.decode('utf-8'))
 
         # LWG 5.7.0+ stamps the match start into the replay itself; prefer it
         # over Drive/Discord dates, which are upload times and can trail the
@@ -248,10 +287,11 @@ class ReplayIndexer:
         ]
 
         return {
-            'filename': filepath.name,
-            'url': rel_path.as_posix(),
+            'filename': logical_path.name,     # what users download
+            'url': rel_path.as_posix(),        # what the site fetches
             'file_date': file_date,
-            'file_size': file_size,
+            'file_size': file_size,            # uncompressed bytes
+            'stored_size': file_stat.st_size,  # bytes on disk / Pages
             'map': replay_data.get('map'),
             'players': active_players,
             'game_version': replay_data.get('gameVersion'),

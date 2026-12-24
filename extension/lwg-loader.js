@@ -145,8 +145,25 @@
     try {
       name = decodeURIComponent(new URL(url, location.href).pathname.split('/').pop()) || name;
     } catch (e) { /* keep the default */ }
+    name = name.replace(/\.gz$/i, '');   // archive stores X.json.gz; the game gets X.json
     return name.toLowerCase().endsWith('.json') ? name : name + '.json';
   }
+
+  // BEGIN replayTextFromBytes (tested by tests/decode.test.mjs)
+  // The archive stores replays gzipped (.json.gz). Decide by the gzip magic
+  // bytes, not the extension: if a server sends Content-Encoding: gzip the
+  // browser has unpacked it already, and plain .json links still work.
+  async function replayTextFromBytes(bytes) {
+    if (bytes.length >= 2 && bytes[0] === 0x1f && bytes[1] === 0x8b) {
+      if (typeof DecompressionStream === 'undefined') {
+        throw new Error('this browser cannot unpack compressed replays');
+      }
+      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+      bytes = new Uint8Array(await new Response(stream).arrayBuffer());
+    }
+    return new TextDecoder('utf-8').decode(bytes);
+  }
+  // END replayTextFromBytes
 
   async function main() {
     const url = replayUrlFromHash();
@@ -160,7 +177,7 @@
     try {
       const response = await fetch(url, { credentials: 'omit' });
       if (!response.ok) throw new Error(`could not fetch the replay (HTTP ${response.status})`);
-      const text = await response.text();
+      const text = await replayTextFromBytes(new Uint8Array(await response.arrayBuffer()));
 
       const replay = JSON.parse(text);
       if (!replay || typeof replay.map !== 'string' || !Array.isArray(replay.players)) {
